@@ -1,4 +1,4 @@
-* Computer Engineering student at Bogazici University.
+ Computer Engineering student at Bogazici University.
 ## Skills
 I have various level of experience in the following programming languages and technologies:
 * C++
