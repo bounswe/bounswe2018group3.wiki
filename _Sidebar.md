@@ -1,5 +1,5 @@
 # **Members**
-* Recep Deniz Aksoy (Communucator)
+* Recep Deniz Aksoy (Communicator)
 * Özge Dinçsoy
 * Anıl Can Kara
 * Ali Uslu
