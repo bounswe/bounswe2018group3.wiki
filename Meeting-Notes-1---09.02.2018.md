@@ -2,7 +2,7 @@
 
 **Date/Time:** 09.02.18 / 17:00
 
-# Attendies:
+# Attendees:
 * Recep Deniz Aksoy (Communicator)
 * Özge Dinçsoy
 * Anıl Can Kara
