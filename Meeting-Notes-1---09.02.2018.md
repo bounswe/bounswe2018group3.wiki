@@ -41,19 +41,31 @@
    * Creating at least one issue for each member.
 
 # TODO's
-* Next Meeting Organisation
+* Next Meeting Organization
+
    **Deadline:** 11.02 23:59 **Assignee:** Deniz
 * Arranging sidebar in wikipage for further use
-   **Deadline:** 10.02 22:00 **Assignees:"" Oguzhan, Umutcan
+
+   **Deadline:** 10.02 22:00 **Assignees:** Oguzhan, Umutcan
 * Meeting 1 notes on wiki
+
    **Deadline:** 10.02 22:00 **Assignee:** Umutcan
 * Creating a Simple Communication Plan
-   **Deadline:** 11.02 23:59 **Assignees:"" Oguzhan, Ozge
+
+   **Deadline:** 11.02 23:59 **Assignees:** Oguzhan, Ozge
 * Personal Pages
+
    **Deadline:** 11.02 23:59 **Assignees:** All group members.
 * Arranging the research page   
+
    **Deadline:** 11.02 23:59 **Assignees:** Emre, Onur, Ali
 * Issue Labels:
+
    **Deadline:** 11.02 23:59 **Assignees:** Furkan, Anıl
 * Creating at least one issue
+
    **Deadline:** 11.02 23:59 **Assignees:** All group members.
+
+* Prepare the documents about repository research
+
+   **Deadline:** 11.02 19:00 **Assignees:** All group members.
