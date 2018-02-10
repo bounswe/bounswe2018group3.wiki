@@ -6,7 +6,7 @@
 * Umutcan Uvut
 * Onur Varkıvanç
 * Furkan Enes Yalçın
-* Oğuzhan Yetimoğlu
+* [Oğuzhan Yetimoğlu](https://github.com/bounswe/bounswe2018group3/wiki/O%C4%9Fuzhan-Yetimo%C4%9Flu)
 * Abdurrahman Emre Yılmaz
 
 # **Meeting Notes**
