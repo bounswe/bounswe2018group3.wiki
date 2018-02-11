@@ -1,6 +1,6 @@
 # **Members**
 * Recep Deniz Aksoy (Communicator)
-* Özge Dinçsoy
+* [Özge Dinçsoy](https://github.com/bounswe/bounswe2018group3/wiki/%C3%96zge-Din%C3%A7soy)
 * [Anıl Can Kara](https://github.com/bounswe/bounswe2018group3/wiki/An%C4%B1l-Can-Kara)
 * Ali Uslu
 * Umutcan Uvut
