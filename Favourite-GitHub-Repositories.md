@@ -13,9 +13,11 @@ Actually, I don't think this is a very good repository in terms of design but it
 * [pipenv](https://github.com/pypa/pipenv)
 Pipenv is the officially recommended packaging tool for Python. It is very useful while developing python packages. I find its ReadMe file very well structured. It has clearly distinguished sections. Language of these sections is pretty clear. But nearly no one was using labels and this made me sad. 
 
-* [Face recognition](https://github.com/ageitgey/face_recognition) has an extremely well structured readme file which makes it so easy to understand what they are working on and how they achieve some of their goals. For example, after each face recognition example, they include a code snippet to allow the readers to understand the concepts easily even if they do not have a background about the topic. In addition, the usage of colorful labels like 
+* [face_recognition](https://github.com/ageitgey/face_recognition) It has an extremely well structured readme file which makes it so easy to understand what they are working on and how they achieve some of their goals. For example, after each face recognition example, they include a code snippet to allow the readers to understand the concepts easily even if they do not have a background about the topic. In addition, the usage of colorful labels like 
 [![PyPI](https://img.shields.io/pypi/v/face_recognition.svg)](https://pypi.python.org/pypi/face_recognition)
 [![Build Status](https://travis-ci.org/ageitgey/face_recognition.svg?branch=master)](https://travis-ci.org/ageitgey/face_recognition)
 [![Documentation Status](https://readthedocs.org/projects/face-recognition/badge/?version=latest)](http://face-recognition.readthedocs.io/en/latest/?badge=latest) makes the document even more readable. Their research area is also enjoyable and interesting to me.
+
+* [jspaint](https://github.com/1j01/jspaint) Paint is the childhood hero of our generation. Seeing somewhat more advanced version of this old friend while exploring GitHub made me feel nostalgic and I liked the way they enhance Paint. It looks very useful and user friendly.
 
 * [Kindle Comic Converter](https://github.com/ciromattia/kcc) is a tool that I have been using for a while. The simplicity and clarity of both its wiki and readme is very nice.
