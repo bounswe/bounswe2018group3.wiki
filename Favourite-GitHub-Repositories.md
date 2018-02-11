@@ -1,5 +1,5 @@
 * [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
-
+I like its structure and pull requests. Also, the issues mentioned there were useful.
 * [Birds Eye - Python debugger](https://github.com/alexmojaki/birdseye)
 I like the way it visualize the features of the app using gifs.
 * [Game of trust](https://github.com/ncase/trust)
