@@ -1,1 +1,17 @@
-Welcome to the bounswe2018group3 wiki!
+# **CMPE 352 - Group 3**
+Welcome to our Wiki! 
+
+This page will be developed in the course of the semester when we are assigned to a project.
+
+For now, you can find all information about us on the sidebar on the right. 
+## Who We Are?
+* [Recep Deniz Aksoy](https://github.com/bounswe/bounswe2018group3/wiki/Recep-Deniz-Aksoy) (Communicator)
+* [Özge Dinçsoy](https://github.com/bounswe/bounswe2018group3/wiki/%C3%96zge-Din%C3%A7soy)
+* [Anıl Can Kara](https://github.com/bounswe/bounswe2018group3/wiki/An%C4%B1l-Can-Kara)
+* Ali Uslu
+* Umutcan Uvut
+* Onur Varkıvanç
+* [Furkan Enes Yalçın](https://github.com/bounswe/bounswe2018group3/wiki/Furkan-Enes-Yalçın)
+* [Oğuzhan Yetimoğlu](https://github.com/bounswe/bounswe2018group3/wiki/O%C4%9Fuzhan-Yetimo%C4%9Flu)
+* Abdurrahman Emre Yılmaz
+
