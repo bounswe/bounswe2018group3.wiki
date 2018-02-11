@@ -25,3 +25,5 @@ Pipenv is the officially recommended packaging tool for Python. It is very usefu
 * [Kindle Comic Converter](https://github.com/ciromattia/kcc) is a tool that I have been using for a while. The simplicity and clarity of both its wiki and readme is very nice.
 
 * [Open Source Society University](https://github.com/ossu/computer-science) is a great repository for the people who would like to self-educate themselves about not only some specific aspects of programming languages. It's concept is "complete education through online materials". It has courses from top tier universities such as MIT, Harvard, Princeton etc. It also has a great curriculum makes the users feel like undergrad computer science student when they progress through courses.
+
+* [Ebook Foundation](https://github.com/EbookFoundation/free-programming-books) is frequently updated list of free resources. It includes books, podcasts, websites, developer tools etc. The repo is the first place to look up for me since I found it. The repository has dozens of materials even in Turkish. You can imagine how many resources it has in English.
