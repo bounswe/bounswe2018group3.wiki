@@ -12,3 +12,8 @@ I heard a lot of things about React. But none of them was about how beautiful an
 Actually, I don't think this is a very good repository in terms of design but it is very useful as an application. It saves you from the burden of carefully formating your code and the others from the burden of reading your terribly formatted code. But its ReadMe file is too long and it really should be distributed in wiki which currently doesn't exist.
 * [pipenv](https://github.com/pypa/pipenv)
 Pipenv is the officially recommended packaging tool for Python. It is very useful while developing python packages. I find its ReadMe file very well structured. It has clearly distinguished sections. Language of these sections is pretty clear. But nearly no one was using labels and this made me sad. 
+
+* [Face recognition](https://github.com/ageitgey/face_recognition) has an extremely well structured readme file which makes it so easy to understand what they are working on and how they achieve some of their goals. For example, after each face recognition example, they include a code snippet to allow the readers to understand the concepts easily even if they do not have a background about the topic. In addition, the usage of colorful labels like 
+[![PyPI](https://img.shields.io/pypi/v/face_recognition.svg)](https://pypi.python.org/pypi/face_recognition)
+[![Build Status](https://travis-ci.org/ageitgey/face_recognition.svg?branch=master)](https://travis-ci.org/ageitgey/face_recognition)
+[![Documentation Status](https://readthedocs.org/projects/face-recognition/badge/?version=latest)](http://face-recognition.readthedocs.io/en/latest/?badge=latest) makes the document even more readable. Their research area is also enjoyable and interesting to me.
