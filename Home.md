@@ -8,7 +8,7 @@ For now, you can find all information about us on the sidebar on the right.
 * [Recep Deniz Aksoy](https://github.com/bounswe/bounswe2018group3/wiki/Recep-Deniz-Aksoy) (Communicator)
 * [Özge Dinçsoy](https://github.com/bounswe/bounswe2018group3/wiki/%C3%96zge-Din%C3%A7soy)
 * [Anıl Can Kara](https://github.com/bounswe/bounswe2018group3/wiki/An%C4%B1l-Can-Kara)
-* Ali Uslu
+* [Ali Uslu](https://github.com/bounswe/bounswe2018group3/wiki/Ali-Uslu)
 * Umutcan Uvut
 * Onur Varkıvanç
 * [Furkan Enes Yalçın](https://github.com/bounswe/bounswe2018group3/wiki/Furkan-Enes-Yalçın)
