@@ -30,9 +30,9 @@ Pipenv is the officially recommended packaging tool for Python. It is very usefu
 
 * [Linux kernel](https://github.com/torvalds/linux). The repository is not really nice but I think the fact that it requires the users to build the documentation files themselves perfectly pictures linux. Plus Github shows that number of contributors is infinite.
 
-*[awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning)
+* [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning)
 This is a versatile repo for machine learning containing many sources. It is also well organized.
 
-*[awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets)
+* [awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets)
 Great repo for improving coding skills. Easy to follow through.
 
