@@ -13,5 +13,5 @@ For now, you can find all information about us on the sidebar on the right.
 * [Onur Varkıvanç](https://github.com/bounswe/bounswe2018group3/wiki/Onur-Varkıvanç)
 * [Furkan Enes Yalçın](https://github.com/bounswe/bounswe2018group3/wiki/Furkan-Enes-Yalçın)
 * [Oğuzhan Yetimoğlu](https://github.com/bounswe/bounswe2018group3/wiki/O%C4%9Fuzhan-Yetimo%C4%9Flu)
-* Abdurrahman Emre Yılmaz
+* [A. Emre Yılmaz](https://github.com/bounswe/bounswe2018group3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
 
