@@ -4,4 +4,4 @@
 
 [GitHub](https://github.com/ozgedincsoy)
 
-Email : [ozgedincsoyboun@gmail.com](ozgedincsoyboun@gmail.com)
+Email : ozgedincsoyboun@gmail.com
