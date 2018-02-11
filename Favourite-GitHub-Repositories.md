@@ -36,3 +36,5 @@ This is a versatile repo for machine learning containing many sources. It is als
 * [awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets)
 Great repo for improving coding skills. Easy to follow through.
 
+* [google/boardgame.io](https://github.com/google/boardgame.io) @ [google](https://github.com/google).
+The goal of this framework is to allow a game author will not need to write any networking or backend code. One of the many examples google repositories.
