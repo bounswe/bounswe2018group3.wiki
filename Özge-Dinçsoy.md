@@ -5,13 +5,8 @@ _"Instead of worrying about what you cannot control, shift your energy to what y
 # Software Skills
 * C, C++, C#
 * Java
-* MATLAB
-* HTML
-* CSS
-* JavaScript
+* HTML, CSS, JavaScript at beginning level
 * Python
-* LATEX
-* MS-OFFICE Programs
 # Contact
 [GitHub](https://github.com/ozgedincsoy)
 
