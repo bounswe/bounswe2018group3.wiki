@@ -21,27 +21,27 @@
 # Agenda
 * Meet up and get to know each other.
 * Weekly meeting time discussion based on group members' schedule.
-* Discussion about GitHub knowledge and share of the useful guides.
-* Creating a list of useful communication platforms and the topics we can use them.
-* Making a draft about our wiki pages and how to use them more efficiently.
-* Finding proper issue labels.
-* Discussion about the repository research and personal wiki pages.
+* Discuss GitHub 
+* Create a list of useful communication platforms and determine what we will use them for. 
+* Make a draft about our wiki pages and how these efficiently.
+* Find proper issue labels.
+* Discuss repository research and personal wiki pages.
 
 # Outcomes
-* We have decided to work as subgroups for different topics mentioned below :
-   * Organization of the regular weekly meetings. Creating a poll for it if necessary.
+* We decided to work as subgroups for different topics mentioned below :
+   * Organization of regular weekly meetings and do a poll if necessary.
    * Creating a sketch for our group's wikipage and sidebar. Documenting meeting 1 notes.
    * Making research about our communication plan - platforms we would like to use.
-   * Deciding the issue labels.
+   * Deciding issue labels.
    * Arranging the repository - research page after everbody finishes their research.
 
 * The topics everbody should spend time about it:
-   * Getting familiar with GitHub platform.
+   * Getting familiar with the GitHub platform.
    * Creating a personal wiki page for the group wiki.
    * Favorite repository research mentioned in Assignment1.pdf.
    * Creating at least one issue for each member.
 
-# TODO's
+# TO-DO list
 * Next Meeting Organization
 
    **Deadline:** 11.02 23:59 **Assignee:** Deniz
