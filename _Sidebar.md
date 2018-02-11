@@ -16,4 +16,4 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2018group3/wiki/Communication-Plan)
 
 # **Research**
-* Favorite GitHub Repositories
+* [Favourite GitHub Repositories](https://github.com/bounswe/bounswe2018group3/wiki/Favourite-GitHub-Repositories)
