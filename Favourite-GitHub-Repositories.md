@@ -18,6 +18,6 @@ Pipenv is the officially recommended packaging tool for Python. It is very usefu
 [![Build Status](https://travis-ci.org/ageitgey/face_recognition.svg?branch=master)](https://travis-ci.org/ageitgey/face_recognition)
 [![Documentation Status](https://readthedocs.org/projects/face-recognition/badge/?version=latest)](http://face-recognition.readthedocs.io/en/latest/?badge=latest) makes the document even more readable. Their research area is also enjoyable and interesting to me.
 
-* [jspaint](https://github.com/1j01/jspaint) Paint is the childhood hero of our generation. Seeing somewhat more advanced version of this old friend while exploring GitHub made me feel nostalgic and I liked the way they enhance Paint. It looks very useful and user friendly.
+* [jspaint](https://github.com/1j01/jspaint) Paint is the childhood hero of our generation. Seeing somewhat more advanced version of this old friend while exploring GitHub made me feel nostalgic. I liked the way they enhance Paint, it looks very useful and user friendly.
 
 * [Kindle Comic Converter](https://github.com/ciromattia/kcc) is a tool that I have been using for a while. The simplicity and clarity of both its wiki and readme is very nice.
