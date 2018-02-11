@@ -1,7 +1,7 @@
 ### About Me
 ***
-I am currently on my third year at Computer Engineering Department in Boğaziçi University. I like learning new algorithms and interested in new technologies.
-I am traveller and also one of those sports addict people. I am at Boğaziçi University track and field team and learn currently tennis. 
+I am currently on my third year at Computer Engineering Department in Boğaziçi University. I like learning new algorithms and I am interested in new technologies.
+I am a traveller and also one of those sports addicted people. I am at Boğaziçi University Track and Field Team and currently learning tennis.
 
 
 ### Contact
