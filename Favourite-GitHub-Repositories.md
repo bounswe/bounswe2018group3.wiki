@@ -38,3 +38,8 @@ Great repo for improving coding skills. Easy to follow through.
 
 * [google/boardgame.io](https://github.com/google/boardgame.io) @ [google](https://github.com/google).
 The goal of this framework is to allow a game author will not need to write any networking or backend code. One of the many examples at google repositories.
+*[awesome-python](https://github.com/vinta/awesome-python)
+Great to learn python frameworks, libraries, software and resources.
+
+*[awesome](https://github.com/sindresorhus/awesome)
+There are a lot of things in this repo about books, gaming, entertainment, databases, media, security, hardware, business, work, networking etc.
