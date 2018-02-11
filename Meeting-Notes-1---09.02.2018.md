@@ -34,6 +34,7 @@
    * Making research about our communication plan - platforms we would like to use.
    * Deciding the issue labels.
    * Arranging the repository - research page after everbody finishes their research.
+
 * The topics everbody should spend time about it:
    * Getting familiar with GitHub platform.
    * Creating a personal wiki page for the group wiki.
