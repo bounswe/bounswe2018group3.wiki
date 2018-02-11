@@ -1,5 +1,5 @@
-* WhatsApp
-* Meeting
-* Google Mail Group
-* Piazza
-* GitHub
+* **WhatsApp** to talk about general details
+* **Meeting** to plan and task distribution
+* **Google Mail Group** to ask questions to team members about minor issues
+* **Piazza** to communicate with the instructor and TA's 
+* **GitHub** issue prossessing
