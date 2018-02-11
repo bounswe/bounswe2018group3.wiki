@@ -10,3 +10,5 @@ I saw this repository on reddit 2 years ago. It is a free and open source softwa
 I heard a lot of things about React. But none of them was about how beautiful and planned their issue labels are. Unlike most other repositories I examined, they are really USING labels. And they are doing it in a way so beautifully organized.
 * [YAPF](https://github.com/google/yapf)
 Actually, I don't think this is a very good repository in terms of design but it is very useful as an application. It saves you from the burden of carefully formating your code and the others from the burden of reading your terribly formatted code. But its ReadMe file is too long and it really should be distributed in wiki which currently doesn't exist.
+* [pipenv](https://github.com/pypa/pipenv)
+Pipenv is the officially recommended packaging tool for Python. It is very useful while developing python packages. I find its ReadMe file very well structured. It has clearly distinguished sections. Language of these sections is pretty clear.
