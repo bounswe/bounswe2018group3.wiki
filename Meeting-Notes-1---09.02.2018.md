@@ -14,28 +14,28 @@
 * Abdurrahman Emre Yılmaz
 
 # Preparation Before Meeting
-* We created a Whatsapp Group to organize and decide the first meetings time and location.
+* We created a Whatsapp Group to organize and to decide the first meeting's time and location.
 * Assignment1 about project repository is read by all group members.
-* We choosed our communicator in the lecture hours.
+* We chose our communicator in the lecture hours.
 
 # Agenda
 * Meet up and get to know each other.
-* Weekly meeting time discussion based on group members schedule.
+* Weekly meeting time discussion based on group members' schedule.
 * Discussion about GitHub knowledge and share of the useful guides.
-* Create a list of useful communication platforms and the topics we can use them.
-* Make a draft about our wiki pages and how to use it more effifciently.
-* Find proper issue labels.
+* Creating a list of useful communication platforms and the topics we can use them.
+* Making a draft about our wiki pages and how to use them more efficiently.
+* Finding proper issue labels.
 * Discussion about the repository research and personal wiki pages.
 
 # Outcomes
 * We have decided to work as subgroups for different topics mentioned below :
-   * Organize of the regular weekly meetings. Creating a poll for it if necessary.
-   * Creating a sketch for our groups wikipage and sidebar. Documenting meeting 1 notes.
+   * Organization of the regular weekly meetings. Creating a poll for it if necessary.
+   * Creating a sketch for our group's wikipage and sidebar. Documenting meeting 1 notes.
    * Making research about our communication plan - platforms we would like to use.
    * Deciding the issue labels.
-   * Arranging the repository - research page after everyody finished their research.
+   * Arranging the repository - research page after everbody finishes their research.
 * The topics everbody should spend time about it:
-   * Getting familiar with GitHub platform
+   * Getting familiar with GitHub platform.
    * Creating a personal wiki page for the group wiki.
    * Favorite repository research mentioned in Assignment1.pdf.
    * Creating at least one issue for each member.
