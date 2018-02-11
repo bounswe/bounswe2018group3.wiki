@@ -21,3 +21,5 @@ Pipenv is the officially recommended packaging tool for Python. It is very usefu
 * [jspaint](https://github.com/1j01/jspaint) Paint is the childhood hero of our generation. Seeing somewhat more advanced version of this old friend while exploring GitHub made me feel nostalgic. I liked the way they enhance Paint, it looks very useful and user friendly.
 
 * [Kindle Comic Converter](https://github.com/ciromattia/kcc) is a tool that I have been using for a while. The simplicity and clarity of both its wiki and readme is very nice.
+
+* [Open Source Society University](https://github.com/ossu/computer-science) is a great repository for the people who would like to self-educate themselves about not only some specific aspects of programming languages. It's concept is "complete education through online materials". It has courses from top tier universities such as MIT, Harvard, Princeton etc. It also has a great curriculum makes the users feel like undergrad computer science student when they progress through courses.
