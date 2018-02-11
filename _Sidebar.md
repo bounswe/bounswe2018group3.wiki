@@ -12,5 +12,7 @@
 # **Meeting Notes**
 * [Meeting 1 - 09.02.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-Notes-1---09.02.2018)
 
+# **Communication Plan**
+
 # **Research**
 * Favorite GitHub Repositories
