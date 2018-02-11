@@ -17,3 +17,5 @@ Pipenv is the officially recommended packaging tool for Python. It is very usefu
 [![PyPI](https://img.shields.io/pypi/v/face_recognition.svg)](https://pypi.python.org/pypi/face_recognition)
 [![Build Status](https://travis-ci.org/ageitgey/face_recognition.svg?branch=master)](https://travis-ci.org/ageitgey/face_recognition)
 [![Documentation Status](https://readthedocs.org/projects/face-recognition/badge/?version=latest)](http://face-recognition.readthedocs.io/en/latest/?badge=latest) makes the document even more readable. Their research area is also enjoyable and interesting to me.
+
+*[Kindle Comic Converter](https://github.com/ciromattia/kcc) is a tool that I have been using for a while. The simplicity and clarity of both its wiki and readme is very nice.
