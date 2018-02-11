@@ -1,5 +1,7 @@
 * [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
 I like its structure and pull requests. Also, the issues mentioned there were useful.
+* [resumecards](https://github.com/ellekasai/resumecards)
+The view of the repository is very nice. It is readable and understandable thanks to emphasizing important points with colorful backgrounds and describing tool by photos step by step.
 * [Birds Eye - Python debugger](https://github.com/alexmojaki/birdseye)
 I like the way it visualize the features of the app using gifs.
 * [Game of trust](https://github.com/ncase/trust)
