@@ -2,4 +2,4 @@
 * **Meeting** to plan and task distribution
 * **Google Mail Group** to ask questions to team members about minor issues
 * **Piazza** to communicate with the instructor and TA's 
-* **GitHub** issue prossessing
+* **GitHub** to issue prossessing
