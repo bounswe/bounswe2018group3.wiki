@@ -3,7 +3,7 @@
 * [Özge Dinçsoy](https://github.com/bounswe/bounswe2018group3/wiki/%C3%96zge-Din%C3%A7soy)
 * [Anıl Can Kara](https://github.com/bounswe/bounswe2018group3/wiki/An%C4%B1l-Can-Kara)
 * Ali Uslu
-* Umutcan Uvut
+* [Umutcan Uvut](https://github.com/bounswe/bounswe2018group3/wiki/Umutcan-Uvut)
 * Onur Varkıvanç
 * [Furkan Enes Yalçın](https://github.com/bounswe/bounswe2018group3/wiki/Furkan-Enes-Yalçın)
 * [Oğuzhan Yetimoğlu](https://github.com/bounswe/bounswe2018group3/wiki/O%C4%9Fuzhan-Yetimo%C4%9Flu)
