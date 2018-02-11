@@ -29,3 +29,10 @@ Pipenv is the officially recommended packaging tool for Python. It is very usefu
 * [Ebook Foundation](https://github.com/EbookFoundation/free-programming-books) is frequently updated list of free resources. It includes books, podcasts, websites, developer tools etc. The repo is the first place to look up for me since I found it. The repository has dozens of materials even in Turkish. You can imagine how many resources it has in English.
 
 * [Linux kernel](https://github.com/torvalds/linux). The repository is not really nice but I think the fact that it requires the users to build the documentation files themselves perfectly pictures linux. Plus Github shows that number of contributors is infinite.
+
+*[awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning)
+This is a versatile repo for machine learning containing many sources. It is also well organized.
+
+*[awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets)
+Great repo for improving coding skills. Easy to follow through.
+
