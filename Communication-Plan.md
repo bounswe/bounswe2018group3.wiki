@@ -1,14 +1,14 @@
 Audience | Place | Purpose | When 
 ------------- | ------------ | ------------- | ------------- 
-Team Members | Whatsapp | to inform members abou | anytime
-Team Members | Boğaziçi University | to plan and task distribution | Mondays at 15:00
-Team Members | Google Drive | to ask questions to team members about minor issues | anytime
-Team Members | GitHub | for issue processing | anytime
-Team Members | Piazza | polling about meeting time and places, general decisions and questions | anytime
-The Big Boss | face-to-face | general feedback | Lecture hours
-Customer | GitHub | feedback about the project | when needed
-Customer | Customer Meeting  | talking about requirements and asking questings about the project | when needed 
-Customer | Piazza | to communicate with the instructor and TA's | anytime
+Team Members | Whatsapp | To inform members about | Anytime
+Team Members | Boğaziçi University | To plan and task distribution | Mondays at 15:00
+Team Members | Google Drive | To ask questions to team members about minor issues | Anytime
+Team Members | GitHub | For issue processing | anytime
+Team Members | Piazza | Polling about meeting time and places, general decisions and questions | Anytime
+The Big Boss | Face-to-Face | General feedback | Lecture hours
+Customer | GitHub | Feedback about the project | When needed
+Customer | Customer Meeting  | Talking about requirements and asking questings about the project | When needed 
+Customer | Piazza | To communicate with the instructor and TA's | Anytime
 
 
   # Team Members
@@ -23,11 +23,15 @@ Customer | Piazza | to communicate with the instructor and TA's | anytime
 * [A. Emre Yılmaz](https://github.com/bounswe/bounswe2018group3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
 
   # Customers
-* Suzan Uskudarli
+* Suzan Üsküdarlı
 * Meriç Turan
+
+ # the Big Boss
+* Suzan Üsküdarlı
 
   # Communication Platforms
 * Meeting
+* Face-to-Face
 * WhatsApp
 * GitHub
 * Piazza
