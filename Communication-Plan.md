@@ -5,9 +5,9 @@ Team Members | Boğaziçi University | to plan and task distribution | Mondays a
 Team Members | Google Drive | to ask questions to team members about minor issues | anytime
 Team Members | GitHub | for issue processing | anytime
 Team Members | Piazza | polling about meeting time and places, general decisions and questions | anytime
-The Boss | face-to-face | a | a
-Customer | GitHub | a | when needed
-Customer | Customer Meeting  | a | when needed 
+The Big Boss | face-to-face | general feedback | Lecture hours
+Customer | GitHub | feedback about the project | when needed
+Customer | Customer Meeting  | talking about requirements and asking questings about the project | when needed 
 Customer | Piazza | to communicate with the instructor and TA's | anytime
 
 
