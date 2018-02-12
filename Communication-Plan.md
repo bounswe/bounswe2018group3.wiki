@@ -1,11 +1,14 @@
-Meeting Type | Place | Purpose | Audience | When
-------------- | ------------ | ------------- | ------------- | -------------
-Project | Whatsapp | to talk about general details | Team Members | anytime
-Project | Boğaziçi University | to plan and task distribution | Team Members | Mondays at 15:00
-Project | Google Drive | to ask questions to team members about minor issues
-Project | GitHub | for issue processing
-Customers | Boğaziçi University |
-Customers | Piazza | to communicate with the instructor and TA's
+Audience | Place | Purpose | When 
+------------- | ------------ | ------------- | ------------- 
+Team Members | Whatsapp | to inform members abou | anytime
+Team Members | Boğaziçi University | to plan and task distribution | Mondays at 15:00
+Team Members | Google Drive | to ask questions to team members about minor issues | anytime
+Team Members | GitHub | for issue processing | anytime
+Team Members | Piazza | polling about meeting time and places, general decisions and questions | anytime
+The Boss | face-to-face | a | a
+Customer | GitHub | a | when needed
+Customer | Customer Meeting  | a | when needed 
+Customer | Piazza | to communicate with the instructor and TA's | anytime
 
 
   # Team Members
