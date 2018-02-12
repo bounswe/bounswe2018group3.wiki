@@ -3,7 +3,7 @@ Audience | Place | Purpose | When
 Team Members | Whatsapp | To inform members about | Anytime
 Team Members | Boğaziçi University | To plan and task distribution | Mondays at 15:00
 Team Members | Google Drive | To ask questions to team members about minor issues | Anytime
-Team Members | GitHub | For issue processing | anytime
+Team Members | GitHub | For issue processing | Anytime
 Team Members | Piazza | Polling about meeting time and places, general decisions and questions | Anytime
 The Big Boss | Face-to-Face | General feedback | Lecture hours
 Customer | GitHub | Feedback about the project | When needed
