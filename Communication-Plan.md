@@ -26,7 +26,7 @@ Customer | Piazza | To communicate with the instructor and TA's | Anytime
 * Suzan Üsküdarlı
 * Meriç Turan
 
- # the Big Boss
+  # the Big Boss
 * Suzan Üsküdarlı
 
   # Communication Platforms
