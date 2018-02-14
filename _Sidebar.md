@@ -12,6 +12,7 @@
 # **Meeting Notes**
 * [Meeting #1 - 09.02.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-Notes-1---09.02.2018)
 * [Meeting #2 - 12.02.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%232-12.02.2018)
+* [Meeting #3 - TBD]
 
 # **Communication Plan**
 * [Communication Plan](https://github.com/bounswe/bounswe2018group3/wiki/Communication-Plan)
