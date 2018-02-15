@@ -1,10 +1,10 @@
 ## 1. User Requirements
 
-#### 1.1 Registration
+### 1.1 Registration
   * 1.1.1 Users shall be able to sign up by providing necessary personal information.
   * 1.1.2 Users shall be able to sign up by linking their Facebook account.
 
-#### 1.2 Registered Users
+### 1.2 Registered Users
 
 ##### 1.2.1 Profiles 
 * 1.2.1.1 Users shall be able to customize their profiles by changing/adding profile photos, and including a short bio and/or personal details.
@@ -49,7 +49,7 @@
 * 1.2.7.1 Users should be able to change the website’s color scheme.
 * 1.2.7.2 Users should be able to change to night mode.
 
-#### 1.3 Guest Users
+### 1.3 Guest Users
 * 1.3.1 Guests shall be able to see event pages created by users.
 * 1.3.2 Guests shall be able to see comments and ratings of users.
 * 1.3.3 Guests shall see a search bar in the homepage.
