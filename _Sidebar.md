@@ -24,3 +24,6 @@
 
 # **Contribution**
 * [Creating Issues](https://github.com/bounswe/bounswe2018group3/wiki/Creating-Issues)
+
+# **Project Requirements**
+* [Requirements](https://github.com/bounswe/bounswe2018group3/wiki/Project-Requirements)
