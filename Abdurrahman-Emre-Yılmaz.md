@@ -1,7 +1,7 @@
 # About
 
 ***
-Currently studing in Computer Engineering Undergraduate Program at Bogazici University.
+Currently studying in Computer Engineering Undergraduate Program at Bogazici University.
 
 # Programming Languages
 
