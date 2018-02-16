@@ -74,11 +74,25 @@
 ### 2.4 Security
   * 2.4.1 The system should use HTTPS, so that the traffic between browser (or app) and the web server is encrypted.
   * 2.4.2 System should deny requests if excessive amount of requests has been made.
-##### 2.4.3 System should be secure against: 
-* 2.4.3.1 SQL injections.
-* 2.4.3.2 Cross site scripting.
-* 2.4.3.3 File upload vulnerabilities.
-* 2.4.3 System should not create weak session IDs so that session hijacking is impossible.
+* ##### 2.4.3  System should be secure against: 
+    * 2.4.3.1 SQL injections.
+    * 2.4.3.2 Cross site scripting.
+    * 2.4.3.3 File upload vulnerabilities.
+
+* 2.4.3 System should not create weak session IDs so that session hijacking is impossible.  
+
+### 2.5 Portability
+  * 2.5.1 The application shall be compatible with various Android devices and web browsers.
+
+### 2.5 Annotations
+  * 2.5.1 Web Annotation Protocol shall be used to store annotations.
+  * 2.5.2 The annotations shall be tested to assure validity. 
+  * 2.5.3 JSON-LD shall be used for annotation representation according to W3C documentation.
+
+### 2.6 Documentation / Coding Style
+  * 2.6.1 Documentation and coding style should be consistent with the standard of the language used. For example, if Python will be used for back-end, PEP-8 style guide should be followed.
+
+
 
 ## Glossary
 
