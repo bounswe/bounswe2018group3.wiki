@@ -54,6 +54,31 @@
 * 1.3.2 Guests shall be able to see comments and ratings of users.
 * 1.3.3 Guests shall see a search bar in the homepage.
 
+--------------
+## 2. Non-functional Requirements
+
+### 2.1 Availability / Accessibility
+  * 2.1.1 The system should work on any web browsers.
+  * 2.1.2 The system should be available %99 of the time.
+  * 2.1.3 If a failure happens, system should be back up within 1 hour.
+  * 2.1.4 The application shall be provided for both web and mobile platforms.
+
+### 2.2 Performance / Response time
+  * 2.3.1 The system shall work with up to a thousand users without crashing.
+  * 2.3.2 The system shall respond to all search requests in 1 seconds.
+
+### 2.3 Reliability
+  * 2.3.1 The system shall back up its database every 1st and 15th day of the month to prevent user related data loss.
+  * 2.3.2 The system shall encrypt all user passwords before storing them in the database.
+
+### 2.4 Security
+  * 2.4.1 The system should use HTTPS, so that the traffic between browser (or app) and the web server is encrypted.
+  * 2.4.2 System should deny requests if excessive amount of requests has been made.
+##### 2.4.3 System should be secure againts:
+    * 2.4.3.1 SQL injections.
+    * 2.4.3.2 Cross site scripting.
+    * 2.4.3.3 File upload vulnerabilities.
+  * 2.4.3 System should not create weak session IDs so that session hijacking is impossible.
 
 ## Glossary
 
