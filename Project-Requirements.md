@@ -74,11 +74,11 @@
 ### 2.4 Security
   * 2.4.1 The system should use HTTPS, so that the traffic between browser (or app) and the web server is encrypted.
   * 2.4.2 System should deny requests if excessive amount of requests has been made.
-##### 2.4.3 System should be secure againts:
-    * 2.4.3.1 SQL injections.
-    * 2.4.3.2 Cross site scripting.
-    * 2.4.3.3 File upload vulnerabilities.
-  * 2.4.3 System should not create weak session IDs so that session hijacking is impossible.
+##### 2.4.3 System should be secure against: 
+* 2.4.3.1 SQL injections.
+* 2.4.3.2 Cross site scripting.
+* 2.4.3.3 File upload vulnerabilities.
+* 2.4.3 System should not create weak session IDs so that session hijacking is impossible.
 
 ## Glossary
 
