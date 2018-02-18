@@ -156,3 +156,4 @@
 
 * Hijacking : Stealing someone's session ID and pretending as the victim. Guessable session ID's can lead to session hijacking.
 
+* Semantic Search : A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
