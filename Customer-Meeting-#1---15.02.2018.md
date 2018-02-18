@@ -1,5 +1,3 @@
-* We discussed annotation format with Meric
-* Discussed requirement categories.
 
 **Location:** BM A4
 
@@ -22,6 +20,7 @@
 * Discussion about the project description.
 * Clarification of requirement categories.
 * Asking for some feedback to our customer about the work that we have carried out until that time.
+* Annotation format.
  
 
 # Outcomes
@@ -34,4 +33,5 @@
 * Enumerate all the meeting notes.  
 * Improve the Wiki home page.
 * Improve the Git page.
+
 Distribution of these tasks among group members will be clarified in our next meeting on Monday.
