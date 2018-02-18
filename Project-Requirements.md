@@ -66,8 +66,8 @@
   * 2.1.4 The application shall be provided for both web and mobile platforms.
 
 ### 2.2 Performance and Response time
-  * 2.3.1 The system shall work with up to a thousand users without crashing.
-  * 2.3.2 The system shall respond to all search requests in 1 seconds.
+  * 2.2.1 The system shall work with up to a thousand users without crashing.
+  * 2.2.2 The system shall respond to all search requests in 1 seconds.
 
 ### 2.3 Reliability
   * 2.3.1 The system shall back up its database every 1st and 15th day of the month to prevent user related data loss.
@@ -81,7 +81,7 @@
     * 2.4.3.2 Cross site scripting.
     * 2.4.3.3 File upload vulnerabilities.
 
-* 2.4.3 System should not create weak session IDs so that session hijacking is impossible.  
+* 2.4.4 System should not create weak session IDs so that session hijacking is impossible.  
 
 ### 2.5 Portability
   * 2.5.1 The application shall be compatible with various Android devices and web browsers.
@@ -98,48 +98,48 @@
 
 # 3. Functional Requirements
 
-### 1 Cultural Event Items
-* 1.1 Cultural event items shall include theater places, musicals, exhibitions, museums and traveling abroad or home.
+### 3.1 Cultural Event Items
+* 3.1.1 Cultural event items shall include theatre places, musicals, exhibitions, museums and travelling abroad or home.
 
-##### 1.2 Displaying a cultural event page.
-* 1.2.1 The system shall provide performing artist on the event page.
-###### 1.2.2 The system shall provide venue(location).
-* 1.2.2.1 The location shall be provided by Google Maps API.
-* 1.2.3 The system shall provide date.
-* 1.2.4 The system shall provide price.
-* 1.2.5 The system shall provide additional information about the type of the event if necessary.
-* 1.2.6 The system shall provide rating and comments of the event.
-##### 1.2.7 They system shall provide semantic tags.
-* 1.2.7.1 The tags can include genre.
-* 1.2.7.2 The tags can include artist country of origin.
-* 1.2.7.3The tags can include another piece of information based on user’s choice.
+##### 3.1.2 Displaying a cultural event page.
+* 3.1.2.1 The system shall provide performing artist on the event page.
+###### 3.1.2.2 The system shall provide venue(location).
+* 3.1.2.2.1 The location shall be provided by Google Maps API.
+* 3.1.2.3 The system shall provide date.
+* 3.1.2.4 The system shall provide price.
+* 3.1.2.5 The system shall provide additional information about the type of the event if necessary.
+* 3.1.2.6 The system shall provide rating and comments of the event.
+##### 3.1.2.7 They system shall provide semantic tags.
+* 3.1.2.7.1 The tags can include genre.
+* 3.1.2.7.2 The tags can include artist country of origin.
+* 3.1.2.7.3 The tags can include another piece of information based on user’s choice.
 
-### 2 Search
+### 3.2 Search
 
-* 2.1 Search function shall have two options whether basic or advanced search. 
+* 3.2.1 Search function shall have two options whether basic or advanced search. 
 
-##### 2.2 Search function shall be based on ‘artist name’, ‘location’, ‘date’,  ‘price’, ‘rating’ or ‘semantic tags’ that are related to given input by user.
-* 2.2.1 Search function shall be used with more than one input.
+##### 3.2.2 Search function shall be based on ‘artist name’, ‘location’, ‘date’,  ‘price’, ‘rating’ or ‘semantic tags’ that are related to given input by user.
+* 3.2.2.1 Search function shall be used with more than one input.
 
-* 2.3 The results of a search shall be limited by the given location.
+* 3.2.3 The results of a search shall be limited by the given location.
 
-* 2.4 The system shall support ‘semantic search’.
+* 3.2.4 The system shall support ‘semantic search’.
 
-* 2.5 The system shall be able to search with parameters that include time intervals.
+* 3.2.5 The system shall be able to search with parameters that include time intervals.
 
-### 3 Recommendation
+### 3.3 Recommendation
 
-##### 3.1 The system shall recommend events to the users. 
-* 3.1.1 The recommendation system shall work based on user’s event histories, users they followed and interests.
+##### 3.3.1 The system shall recommend events to the users. 
+* 3.3.1.1 The recommendation system shall work based on user’s event histories, users they followed and interests.
 
-### 4 Annotation
+### 3.4 Annotation
 
-##### 4.1 The system shall support annotations.
-* 4.1.1 Annotations shall include explanations.
-* 4.1.2 Annotations shall include questions and answers.
-* 4.1.3 Annotations shall include geographical references.
-##### 4.1.4 Annotations shall include links.
-* 4.1.4.1 The links shall be able to refer to semantic resources for providing more detailed information about the story.
+##### 3.4.1 The system shall support annotations.
+* 3.4.1.1 Annotations shall include explanations.
+* 3.4.1.2 Annotations shall include questions and answers.
+* 3.4.1.3 Annotations shall include geographical references.
+##### 3.4.1.4 Annotations shall include links.
+* 3.4.1.4.1 The links shall be able to refer to semantic resources for providing more detailed information about the story.
 
 
 ## Glossary
