@@ -94,6 +94,52 @@
 ### 2.7 Documentation / Coding Style
   * 2.7.1 Documentation and coding style should be consistent with the standard of the language used. For example, if Python will be used for back-end, PEP-8 style guide should be followed.
 
+--------------
+
+# 3. Functional Requirements
+
+### 1 Cultural Event Items
+* 1.1 Cultural event items shall include theater places, musicals, exhibitions, museums and traveling abroad or home.
+
+##### 1.2 Displaying a cultural event page.
+* 1.2.1 The system shall provide performing artist on the event page.
+###### 1.2.2 The system shall provide venue(location).
+* 1.2.2.1 The location shall be provided by Google Maps API.
+* 1.2.3 The system shall provide date.
+* 1.2.4 The system shall provide price.
+* 1.2.5 The system shall provide additional information about the type of the event if necessary.
+* 1.2.6 The system shall provide rating and comments of the event.
+##### 1.2.7 They system shall provide semantic tags.
+* 1.2.7.1 The tags can include genre.
+* 1.2.7.2 The tags can include artist country of origin.
+* 1.2.7.3The tags can include another piece of information based on user’s choice.
+
+### 2 Search
+
+* 2.1 Search function shall have two options whether basic or advanced search. 
+
+##### 2.2 Search function shall be based on ‘artist name’, ‘location’, ‘date’,  ‘price’, ‘rating’ or ‘semantic tags’ that are related to given input by user.
+* 2.2.1 Search function shall be used with more than one input.
+
+* 2.3 The results of a search shall be limited by the given location.
+
+* 2.4 The system shall support ‘semantic search’.
+
+* 2.5 The system shall be able to search with parameters that include time intervals.
+
+### 3 Recommendation
+
+##### 3.1 The system shall recommend events to the users. 
+* 3.1.1 The recommendation system shall work based on user’s event histories, users they followed and interests.
+
+### 4 Annotation
+
+##### 4.1 The system shall support annotations.
+* 4.1.1 Annotations shall include explanations.
+* 4.1.2 Annotations shall include questions and answers.
+* 4.1.3 Annotations shall include geographical references.
+##### 4.1.4 Annotations shall include links.
+* 4.1.4.1 The links shall be able to refer to semantic resources for providing more detailed information about the story.
 
 
 ## Glossary
@@ -109,3 +155,4 @@
 * Cross site scripting : Injecting malicious Javascript code.
 
 * Hijacking : Stealing someone's session ID and pretending as the victim. Guessable session ID's can lead to session hijacking.
+
