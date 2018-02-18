@@ -99,7 +99,7 @@
 # 3. Functional Requirements
 
 ### 3.1 Cultural Event Items
-* 3.1.1 Cultural event items shall include theatre places, musicals, exhibitions, museums and travelling abroad or home.
+* 3.1.1 Cultural event items shall include theaters, musicals, exhibitions, museums and travelling internationally or domestically
 
 ##### 3.1.2 Displaying a cultural event page.
 * 3.1.2.1 The system shall provide performing artist on the event page.
@@ -129,7 +129,7 @@
 
 ### 3.3 Recommendation
 
-##### 3.3.1 The system shall recommend events to the users. 
+##### 3.3.1 The system shall recommend events to users. 
 * 3.3.1.1 The recommendation system shall work based on user’s event histories, users they followed and interests.
 
 ### 3.4 Annotation
