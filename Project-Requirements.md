@@ -86,13 +86,13 @@
 ### 2.5 Portability
   * 2.5.1 The application shall be compatible with various Android devices and web browsers.
 
-### 2.5 Annotations
-  * 2.5.1 Web Annotation Protocol shall be used to store annotations.
-  * 2.5.2 The annotations shall be tested to assure validity. 
-  * 2.5.3 JSON-LD shall be used for annotation representation according to W3C documentation.
+### 2.6 Annotations
+  * 2.6.1 Web Annotation Protocol shall be used to store annotations.
+  * 2.6.2 The annotations shall be tested to assure validity. 
+  * 2.6.3 JSON-LD shall be used for annotation representation according to W3C documentation.
 
-### 2.6 Documentation / Coding Style
-  * 2.6.1 Documentation and coding style should be consistent with the standard of the language used. For example, if Python will be used for back-end, PEP-8 style guide should be followed.
+### 2.7 Documentation / Coding Style
+  * 2.7.1 Documentation and coding style should be consistent with the standard of the language used. For example, if Python will be used for back-end, PEP-8 style guide should be followed.
 
 
 
