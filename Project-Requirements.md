@@ -1,10 +1,10 @@
-## 1. User Requirements
+# 1. User Requirements
 
-### 1.1 Registration
+## 1.1 Registration
   * 1.1.1 Users shall be able to sign up by providing necessary personal information.
   * 1.1.2 Users shall be able to sign up by linking their Facebook account.
 
-### 1.2 Registered Users
+## 1.2 Registered Users
 
 ### 1.2.1 Profiles 
 * 1.2.1.1 Users shall be able to customize their profiles by changing/adding profile photos, and including a short bio and/or personal details.
@@ -50,13 +50,14 @@
 * 1.2.7.2 Users should be able to change to night mode.
 * 1.2.7.3 At least one of the color schemes should be suitable for colorblind people.
 
-### 1.3 Guest Users
+## 1.3 Guest Users
+
 * 1.3.1 Guests shall be able to see event pages created by users.
 * 1.3.2 Guests shall be able to see comments and ratings of users.
 * 1.3.3 Guests shall see a search bar in the homepage.
 
 --------------
-## 2. Non-functional Requirements
+# 2. Non-functional Requirements
 
 ### 2.1 Availability and Accessibility
   * 2.1.1 The system should work on any web browsers.
@@ -100,3 +101,11 @@
 * Strangers: Users which a user doesn't follow.
 
 * Watching: If certain users are watching an activity type (i.e. musicals), they will be alerted when that type of activity is coming up.
+
+* Encryption : The process of encoding a message or information in such a way that only authorized parties can access it 
+
+* HTTPS : HTTPS (HTTP Secure) is an adaptation of the Hypertext Transfer Protocol (HTTP) for secure communication over a computer network, and is widely used on the Internet. In HTTPS, the communication protocol is encrypted by Transport Layer Security (TLS), or formerly, its predecessor, Secure Sockets Layer (SSL).
+
+* Cross site scripting : Injecting malicious Javascript code.
+
+* Hijacking : Stealing someone's session ID and pretending as the victim. Guessable session ID's can lead to session hijacking.
