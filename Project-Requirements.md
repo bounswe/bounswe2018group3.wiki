@@ -57,13 +57,13 @@
 --------------
 ## 2. Non-functional Requirements
 
-### 2.1 Availability / Accessibility
+### 2.1 Availability and Accessibility
   * 2.1.1 The system should work on any web browsers.
   * 2.1.2 The system should be available %99 of the time.
   * 2.1.3 If a failure happens, system should be back up within 1 hour.
   * 2.1.4 The application shall be provided for both web and mobile platforms.
 
-### 2.2 Performance / Response time
+### 2.2 Performance and Response time
   * 2.3.1 The system shall work with up to a thousand users without crashing.
   * 2.3.2 The system shall respond to all search requests in 1 seconds.
 
