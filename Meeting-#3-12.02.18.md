@@ -27,6 +27,7 @@
 * We've decided that every week, another person should take notes.
 * We should rearrange our requirements according to Meric's feedback.
 * We decided that repository should look concise, professional and minimalistic.
+* We decided that git page should be improved.
 
 # TO-DO list
 * Rearranging and tidying requirements.
