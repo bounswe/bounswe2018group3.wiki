@@ -64,6 +64,7 @@
   * 2.1.2 The system should be available %99 of the time.
   * 2.1.3 If a failure happens, system should be back up within 1 hour.
   * 2.1.4 The application shall be provided for both web and mobile platforms.
+  * 2.1.5 Color schemes should be accessible for colorblind people.
 
 ### 2.2 Performance and Response time
   * 2.2.1 The system shall work with up to a thousand users without crashing.
