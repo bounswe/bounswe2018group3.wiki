@@ -123,7 +123,7 @@
 * 3.2.1 Search function shall have two options whether basic or advanced search. 
 
 * ##### 3.2.2 Search function shall be based on ‘artist name’, ‘location’, ‘date’,  ‘price’, ‘rating’ or ‘semantic tags’ that are related to given input by user.
-* 3.2.2.1 Search function shall be used with more than one input.
+    * 3.2.2.1 Search function shall be used with more than one input.
 
 * 3.2.3 The results of a search shall be limited by the given location.
 
