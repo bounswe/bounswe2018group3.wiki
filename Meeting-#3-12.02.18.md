@@ -31,7 +31,7 @@
 # TO-DO list
 * Rearranging and tidying requirements.
 
-   **Deadline:** 21.02 23:59 **Assignee:** Onur Varkıvanç.
+   **Deadline:** 21.02 23:59 **Assignee:** Onur Varkıvanç
 * Revise and edit the glossary of the requirements.
 
    **Deadline:** 22.02 23:59 **Assignees:** Ali Uslu
@@ -43,7 +43,10 @@
    **Deadline:** 23.02 23:59 **Assignees:** Furkan Enes Yalçın 
 * Asking customer about project plan.
 
-   **Deadline:** 20.02 23:59 **Assignees:** Recep Deniz Aksoy.
+   **Deadline:** 20.02 23:59 **Assignees:** Recep Deniz Aksoy
+* Improving git page.
+
+   **Deadline:** 21.02 23:59 **Assignees:**  Oğuzhan Yetimoğlu
 * Project Plan research, reading slides and finding tools like Gantt chart generator etc.
 
-   **Deadline:** 21.02 23:59 **Assignees:** Anıl Can Kara, Oğuzhan Yetimoğlu, Umutcan Uvut, Özge Dinçsoy.
+   **Deadline:** 21.02 23:59 **Assignees:** Anıl Can Kara, Umutcan Uvut, Özge Dinçsoy
