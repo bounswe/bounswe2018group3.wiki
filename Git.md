@@ -1,8 +1,16 @@
+# What is Git?
+
+Git is a version control system for tracking changes in computer files and coordinating work on those files among multiple people. It is primarily used for source code management in software development, but it can be used to keep track of changes in any set of files. As a distributed revision control system it is aimed at speed, data integrity, and support for distributed, non-linear workflows.
+
+Git was created by Linus Torvalds in 2005 for development of the Linux kernel, with other kernel developers contributing to its initial development.Its current maintainer since 2005 is Junio Hamano.
+
+
+
 * Git is a fast and modern implementation of version control.
 * Git provides a history of content changes.
 * Git facilitates collaborative changes to files.
 * Git is easy to use for any type of knowledge worker.
-
+--------
 # Basic Git commands
 
 | Git task | Notes | Git commands |
@@ -37,3 +45,8 @@ Create a new local repository | | git init |
 |Undo local changes|If you mess up, you can replace the changes in your working tree with the last content in head: Changes already added to the index, as well as new files, will be kept.|git checkout -- \<filename>|
 |Undo local changes|Instead, to drop all your local changes and commits, fetch the latest history from the server and point your local master branch at it, do this:|git fetch origin or git reset --hard origin/master|
 |Search|Search the working directory for foo():	|git grep "foo()"|
+
+-----
+### References
+* https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html
+* https://en.wikipedia.org/wiki/Git
