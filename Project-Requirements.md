@@ -101,19 +101,18 @@
 
 ### 3.1 Cultural Event Items
 * 3.1.1 Cultural event items shall include theaters, musicals, exhibitions, museums and travelling internationally or domestically
-
-##### 3.1.2 Displaying a cultural event page.
-* 3.1.2.1 The system shall provide performing artist on the event page.
-###### 3.1.2.2 The system shall provide venue(location).
-* 3.1.2.2.1 The location shall be provided by Google Maps API.
+* ##### 3.1.2 Displaying a cultural event page.
+    * 3.1.2.1 The system shall provide performing artist on the event page.
+* ###### 3.1.2.2 The system shall provide venue(location).
+    * 3.1.2.2.1 The location shall be provided by Google Maps API.
 * 3.1.2.3 The system shall provide date.
 * 3.1.2.4 The system shall provide price.
 * 3.1.2.5 The system shall provide additional information about the type of the event if necessary.
 * 3.1.2.6 The system shall provide rating and comments of the event.
-##### 3.1.2.7 They system shall provide semantic tags.
-* 3.1.2.7.1 The tags can include genre.
-* 3.1.2.7.2 The tags can include artist country of origin.
-* 3.1.2.7.3 The tags can include another piece of information based on user’s choice.
+* ##### 3.1.2.7 They system shall provide semantic tags.
+    * 3.1.2.7.1 The tags can include genre.
+    * 3.1.2.7.2 The tags can include artist country of origin.
+    * 3.1.2.7.3 The tags can include another piece of information based on user’s choice.
 
 ### 3.2 Search
 
@@ -130,17 +129,17 @@
 
 ### 3.3 Recommendation
 
-##### 3.3.1 The system shall recommend events to users. 
-* 3.3.1.1 The recommendation system shall work based on user’s event histories, users they followed and interests.
+* ##### 3.3.1 The system shall recommend events to users. 
+    * 3.3.1.1 The recommendation system shall work based on user’s event histories, users they followed and interests.
 
 ### 3.4 Annotation
 
-##### 3.4.1 The system shall support annotations.
-* 3.4.1.1 Annotations shall include explanations.
-* 3.4.1.2 Annotations shall include questions and answers.
-* 3.4.1.3 Annotations shall include geographical references.
-##### 3.4.1.4 Annotations shall include links.
-* 3.4.1.4.1 The links shall be able to refer to semantic resources for providing more detailed information about the story.
+* ##### 3.4.1 The system shall support annotations.
+    * 3.4.1.1 Annotations shall include explanations.
+    * 3.4.1.2 Annotations shall include questions and answers.
+    * 3.4.1.3 Annotations shall include geographical references.
+* ##### 3.4.1.4 Annotations shall include links.
+    * 3.4.1.4.1 The links shall be able to refer to semantic resources for providing more detailed information about the story.
 
 
 ## Glossary
