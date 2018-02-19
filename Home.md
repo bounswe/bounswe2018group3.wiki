@@ -1,9 +1,10 @@
 # **CMPE 352 - Group 3**
 Welcome to our Wiki! 
 
-This page will be developed in the course of the semester when we are assigned to a project.
+Our project is creating a social platform for people who like to attend cultural activities. You can find the detailed description [here](https://github.com/bounswe/bounswe2018group3/blob/master/CulturalActivitiesProjectDescription.pdf). The features of our project will be determined throughout this semester. 
 
-For now, you can find all information about us on the sidebar on the right. 
+For now, you can find all information about us and the project on the sidebar. 
+
 ## Who We Are
 * [Recep Deniz Aksoy](https://github.com/bounswe/bounswe2018group3/wiki/Recep-Deniz-Aksoy) (Communicator)
 * [Özge Dinçsoy](https://github.com/bounswe/bounswe2018group3/wiki/%C3%96zge-Din%C3%A7soy)
