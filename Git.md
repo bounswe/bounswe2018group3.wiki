@@ -1,13 +1,13 @@
-[What is Git?](https://github.com/bounswe/bounswe2018group3/wiki/Git#what-is-git)
-[Git Basics](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-basics)
-[Snapshots, Not Differences](https://github.com/bounswe/bounswe2018group3/wiki/Git#snapshots-not-differences)
-[Nearly Every Operation Is Local](https://github.com/bounswe/bounswe2018group3/wiki/Git#nearly-every-operation-is-local)
-[Git Has Integrity](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-has-integrity)
-[Git Generally Only Adds Data](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-generally-only-adds-data)
-[The Three States](https://github.com/bounswe/bounswe2018group3/wiki/Git#the-three-states)
-[Some Advantages](https://github.com/bounswe/bounswe2018group3/wiki/Git#some-advantages)
-[Basic Git commands](https://github.com/bounswe/bounswe2018group3/wiki/Git#basic-git-commands)
-[References](https://github.com/bounswe/bounswe2018group3/wiki/Git#references)
+* [What is Git?](https://github.com/bounswe/bounswe2018group3/wiki/Git#what-is-git)
+* [Git Basics](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-basics)
+* [Snapshots, Not Differences](https://github.com/bounswe/bounswe2018group3/wiki/Git#snapshots-not-differences)
+* [Nearly Every Operation Is Local](https://github.com/bounswe/bounswe2018group3/wiki/Git#nearly-every-operation-is-local)
+* [Git Has Integrity](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-has-integrity)
+* [Git Generally Only Adds Data](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-generally-only-adds-data)
+* [The Three States](https://github.com/bounswe/bounswe2018group3/wiki/Git#the-three-states)
+* [Some Advantages](https://github.com/bounswe/bounswe2018group3/wiki/Git#some-advantages)
+* [Basic Git commands](https://github.com/bounswe/bounswe2018group3/wiki/Git#basic-git-commands)
+* [References](https://github.com/bounswe/bounswe2018group3/wiki/Git#references)
 
 
 
