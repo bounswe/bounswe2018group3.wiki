@@ -1,4 +1,4 @@
-##### [1. What is Git?](https://github.com/bounswe/bounswe2018group3/wiki/Git#what-is-git)
+##### [1. What is Git?](https://github.com/bounswe/bounswe2018group3/wiki/Git#1-what-is-git-1)
 ##### [2. Git Basics](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-basics)
 * [2.1. Snapshots, Not Differences](https://github.com/bounswe/bounswe2018group3/wiki/Git#snapshots-not-differences)
 * [2.2. Nearly Every Operation Is Local](https://github.com/bounswe/bounswe2018group3/wiki/Git#nearly-every-operation-is-local)
