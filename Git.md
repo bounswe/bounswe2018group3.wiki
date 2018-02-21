@@ -1,13 +1,13 @@
-###### [1. What is Git?](https://github.com/bounswe/bounswe2018group3/wiki/Git#what-is-git)
-###### [2. Git Basics](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-basics)
-* [2.1 Snapshots, Not Differences](https://github.com/bounswe/bounswe2018group3/wiki/Git#snapshots-not-differences)
-* [2.2 Nearly Every Operation Is Local](https://github.com/bounswe/bounswe2018group3/wiki/Git#nearly-every-operation-is-local)
-* [2.3 Git Has Integrity](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-has-integrity)
-* [2.4 Git Generally Only Adds Data](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-generally-only-adds-data)
-* [2.5 The Three States](https://github.com/bounswe/bounswe2018group3/wiki/Git#the-three-states)
-* [2.6 Some Advantages](https://github.com/bounswe/bounswe2018group3/wiki/Git#some-advantages)
-###### [3 Basic Git commands](https://github.com/bounswe/bounswe2018group3/wiki/Git#basic-git-commands)
-###### [4 References](https://github.com/bounswe/bounswe2018group3/wiki/Git#references)
+##### [1. What is Git?](https://github.com/bounswe/bounswe2018group3/wiki/Git#what-is-git)
+##### [2. Git Basics](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-basics)
+* [2.1. Snapshots, Not Differences](https://github.com/bounswe/bounswe2018group3/wiki/Git#snapshots-not-differences)
+* [2.2. Nearly Every Operation Is Local](https://github.com/bounswe/bounswe2018group3/wiki/Git#nearly-every-operation-is-local)
+* [2.3. Git Has Integrity](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-has-integrity)
+* [2.4. Git Generally Only Adds Data](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-generally-only-adds-data)
+* [2.5. The Three States](https://github.com/bounswe/bounswe2018group3/wiki/Git#the-three-states)
+* [2.6. Some Advantages](https://github.com/bounswe/bounswe2018group3/wiki/Git#some-advantages)
+##### [3. Basic Git commands](https://github.com/bounswe/bounswe2018group3/wiki/Git#basic-git-commands)
+##### [4. References](https://github.com/bounswe/bounswe2018group3/wiki/Git#references)
 
 
 
