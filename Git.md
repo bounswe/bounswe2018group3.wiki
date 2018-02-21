@@ -1,16 +1,14 @@
 ##### [1. What is Git?](https://github.com/bounswe/bounswe2018group3/wiki/Git#1-what-is-git-1)
-##### [2. Git Basics](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-basics)
-* [2.1. Snapshots, Not Differences](https://github.com/bounswe/bounswe2018group3/wiki/Git#snapshots-not-differences)
-* [2.2. Nearly Every Operation Is Local](https://github.com/bounswe/bounswe2018group3/wiki/Git#nearly-every-operation-is-local)
-* [2.3. Git Has Integrity](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-has-integrity)
-* [2.4. Git Generally Only Adds Data](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-generally-only-adds-data)
-* [2.5. The Three States](https://github.com/bounswe/bounswe2018group3/wiki/Git#the-three-states)
-* [2.6. Some Advantages](https://github.com/bounswe/bounswe2018group3/wiki/Git#some-advantages)
-##### [3. Basic Git commands](https://github.com/bounswe/bounswe2018group3/wiki/Git#basic-git-commands)
-##### [4. References](https://github.com/bounswe/bounswe2018group3/wiki/Git#references)
-
-
-
+##### [2. Git Basics](https://github.com/bounswe/bounswe2018group3/wiki/Git#2-git-basics-1)
+* [2.1. Snapshots, Not Differences](https://github.com/bounswe/bounswe2018group3/wiki/Git#21-snapshots-not-differences)
+* [2.2. Nearly Every Operation Is Local](https://github.com/bounswe/bounswe2018group3/wiki/Git#22-nearly-every-operation-is-local)
+* [2.3. Git Has Integrity](https://github.com/bounswe/bounswe2018group3/wiki/Git#23-git-has-integrity)
+* [2.4. Git Generally Only Adds Data](https://github.com/bounswe/bounswe2018group3/wiki/Git#24-git-generally-only-adds-data)
+* [2.5. The Three States](https://github.com/bounswe/bounswe2018group3/wiki/Git#25-the-three-states)
+* [2.6. Some Advantages](https://github.com/bounswe/bounswe2018group3/wiki/Git#26-some-advantages)
+##### [3. Basic Git commands](https://github.com/bounswe/bounswe2018group3/wiki/Git#3-basic-git-commands-1)
+##### [4. References](https://github.com/bounswe/bounswe2018group3/wiki/Git#4-references-1)
+-----------
 
 # 1. What is Git?
 
