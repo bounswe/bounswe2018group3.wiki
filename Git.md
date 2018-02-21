@@ -1,3 +1,17 @@
+[What is Git?](https://github.com/bounswe/bounswe2018group3/wiki/Git#what-is-git)
+[Git Basics](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-basics)
+[Snapshots, Not Differences](https://github.com/bounswe/bounswe2018group3/wiki/Git#snapshots-not-differences)
+[Nearly Every Operation Is Local](https://github.com/bounswe/bounswe2018group3/wiki/Git#nearly-every-operation-is-local)
+[Git Has Integrity](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-has-integrity)
+[Git Generally Only Adds Data](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-generally-only-adds-data)
+[The Three States](https://github.com/bounswe/bounswe2018group3/wiki/Git#the-three-states)
+[Some Advantages](https://github.com/bounswe/bounswe2018group3/wiki/Git#some-advantages)
+[Basic Git commands](https://github.com/bounswe/bounswe2018group3/wiki/Git#basic-git-commands)
+[References](https://github.com/bounswe/bounswe2018group3/wiki/Git#references)
+
+
+
+
 # What is Git?
 
 Git is a version control system (VCS) for tracking changes in computer files and coordinating work on those files among multiple people. It is primarily used for source code management in software development, but it can be used to keep track of changes in any set of files. As a distributed revision control system it is aimed at speed, data integrity, and support for distributed, non-linear workflows.
