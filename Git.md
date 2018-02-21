@@ -1,29 +1,29 @@
-* [What is Git?](https://github.com/bounswe/bounswe2018group3/wiki/Git#what-is-git)
-* [Git Basics](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-basics)
-* [Snapshots, Not Differences](https://github.com/bounswe/bounswe2018group3/wiki/Git#snapshots-not-differences)
-* [Nearly Every Operation Is Local](https://github.com/bounswe/bounswe2018group3/wiki/Git#nearly-every-operation-is-local)
-* [Git Has Integrity](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-has-integrity)
-* [Git Generally Only Adds Data](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-generally-only-adds-data)
-* [The Three States](https://github.com/bounswe/bounswe2018group3/wiki/Git#the-three-states)
-* [Some Advantages](https://github.com/bounswe/bounswe2018group3/wiki/Git#some-advantages)
-* [Basic Git commands](https://github.com/bounswe/bounswe2018group3/wiki/Git#basic-git-commands)
-* [References](https://github.com/bounswe/bounswe2018group3/wiki/Git#references)
+* [1. What is Git?](https://github.com/bounswe/bounswe2018group3/wiki/Git#what-is-git)
+* [2. Git Basics](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-basics)
+* [2.1 Snapshots, Not Differences](https://github.com/bounswe/bounswe2018group3/wiki/Git#snapshots-not-differences)
+* [2.2 Nearly Every Operation Is Local](https://github.com/bounswe/bounswe2018group3/wiki/Git#nearly-every-operation-is-local)
+* [2.3 Git Has Integrity](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-has-integrity)
+* [2.4 Git Generally Only Adds Data](https://github.com/bounswe/bounswe2018group3/wiki/Git#git-generally-only-adds-data)
+* [2.5 The Three States](https://github.com/bounswe/bounswe2018group3/wiki/Git#the-three-states)
+* [2.6 Some Advantages](https://github.com/bounswe/bounswe2018group3/wiki/Git#some-advantages)
+* [3 Basic Git commands](https://github.com/bounswe/bounswe2018group3/wiki/Git#basic-git-commands)
+* [4 References](https://github.com/bounswe/bounswe2018group3/wiki/Git#references)
 
 
 
 
-# What is Git?
+# 1. What is Git?
 
 Git is a version control system (VCS) for tracking changes in computer files and coordinating work on those files among multiple people. It is primarily used for source code management in software development, but it can be used to keep track of changes in any set of files. As a distributed revision control system it is aimed at speed, data integrity, and support for distributed, non-linear workflows.
 
 Git was created by Linus Torvalds in 2005 for development of the Linux kernel, with other kernel developers contributing to its initial development.Its current maintainer since 2005 is Junio Hamano.
 
 ---------
-# Git Basics
+# 2. Git Basics
 
 As you learn Git, try to clear your mind of the things you may know about other VCSs, such as CVS, Subversion or Perforce — doing so will help you avoid subtle confusion when using the tool. Even though Git’s user interface is fairly similar to these other VCSs, Git stores and thinks about information in a very different way, and understanding these differences will help you avoid becoming confused while using it.
 
-### Snapshots, Not Differences
+### 2.1. Snapshots, Not Differences
 
 The major difference between Git and any other VCS (Subversion and friends included) is the way Git thinks about its data. Conceptually, most other systems store information as a list of file-based changes. These other systems (CVS, Subversion, Perforce, Bazaar, and so on) think of the information they store as a set of files and the changes made to each file over time (this is commonly described as delta-based version control).
 
@@ -39,7 +39,7 @@ Figure 2. Storing data as snapshots of the project over time.
 
 This is an important distinction between Git and nearly all other VCSs. It makes Git reconsider almost every aspect of version control that most other systems copied from the previous generation. This makes Git more like a mini filesystem with some incredibly powerful tools built on top of it, rather than simply a VCS.
 
-### Nearly Every Operation Is Local
+### 2.2. Nearly Every Operation Is Local
 
 Most operations in Git need only local files and resources to operate — generally no information is needed from another computer on your network. If you’re used to a CVCS where most operations have that network latency overhead, this aspect of Git will make you think that the gods of speed have blessed Git with unworldly powers. Because you have the entire history of the project right there on your local disk, most operations seem almost instantaneous.
 
@@ -47,7 +47,7 @@ For example, to browse the history of the project, Git doesn’t need to go out 
 
 This also means that there is very little you can’t do if you’re offline or off VPN. If you get on an airplane or a train and want to do a little work, you can commit happily (to your local copy, remember?) until you get to a network connection to upload. If you go home and can’t get your VPN client working properly, you can still work. In many other systems, doing so is either impossible or painful. In Perforce, for example, you can’t do much when you aren’t connected to the server; and in Subversion and CVS, you can edit files, but you can’t commit changes to your database (because your database is offline). This may not seem like a huge deal, but you may be surprised what a big difference it can make.
 
-### Git Has Integrity
+### 2.3. Git Has Integrity
 
 Everything in Git is check-summed before it is stored and is then referred to by that checksum. This means it’s impossible to change the contents of any file or directory without Git knowing about it. This functionality is built into Git at the lowest levels and is integral to its philosophy. You can’t lose information in transit or get file corruption without Git being able to detect it.
 
@@ -57,13 +57,13 @@ The mechanism that Git uses for this checksumming is called a SHA-1 hash. This i
 
 You will see these hash values all over the place in Git because it uses them so much. In fact, Git stores everything in its database not by file name but by the hash value of its contents.
 
-### Git Generally Only Adds Data
+### 2.4. Git Generally Only Adds Data
 
 When you do actions in Git, nearly all of them only add data to the Git database. It is hard to get the system to do anything that is not undoable or to make it erase data in any way. As with any VCS, you can lose or mess up changes you haven’t committed yet, but after you commit a snapshot into Git, it is very difficult to lose, especially if you regularly push your database to another repository.
 
 This makes using Git a joy because we know we can experiment without the danger of severely screwing things up.
 
-### The Three States
+### 2.5. The Three States
 
 Pay attention now — here is the main thing to remember about Git if you want the rest of your learning process to go smoothly. Git has three main states that your files can reside in: committed, modified, and staged:
 * Committed means that the data is safely stored in your local database.
@@ -90,14 +90,14 @@ The basic Git workflow goes something like this:
 f a particular version of a file is in the Git directory, it’s considered committed. If it has been modified and was added to the staging area, it is staged. And if it was changed since it was checked out but has not been staged, it is modified. 
 
 
-### Some Advantages 
+### 2.6. Some Advantages 
 
 * Git is a fast and modern implementation of version control.
 * Git provides a history of content changes.
 * Git facilitates collaborative changes to files.
 * Git is easy to use for any type of knowledge worker.
 --------
-# Basic Git commands
+# 3. Basic Git commands
 
 | Git task | Notes | Git commands |
 | ------------ | ------------- | -------------| 
@@ -133,7 +133,7 @@ Create a new local repository | | git init |
 |Search|Search the working directory for foo():	|git grep "foo()"|
 
 -----
-### References
+### 4. References
 * https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html
 * https://en.wikipedia.org/wiki/Git
 * https://git-scm.com/book/en/v2/Getting-Started-Git-Basics
