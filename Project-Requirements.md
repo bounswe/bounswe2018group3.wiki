@@ -1,3 +1,51 @@
+## Glossary
+
+*Cultural event items: These stand for cultural events that come attached with tags, artist, date, price and venue. 
+
+*Tag: A categoric designation that attaches to various items.
+
+*Semantic tags: These are tags that take meaning and content into account.
+
+*Basic or advanced search: This permits users to search for events and users. 
+
+*Recommend: This feature recommends specific events to a particular user based on their event history, interests and users they follow.
+
+*Follow: This permits users to follow other users or events
+
+*Interests: Tags that are of interest to the user.
+
+*Sign up: When a user registers by providing necessary personal information.
+
+*Log in: When a user logs in to the system with the information they provided signing up.
+
+*Profile: Display of data associated with a particular user. This is unique to each user.
+
+*Notification: This permits users to be notified of certaint events.
+
+*Color schemes: A grouping of colors used for the site.
+
+*Block: This permits users to block certain events.
+
+*Share: This permits users to share events with other users.
+
+*SQL injection: When an attacker injects malicious SQL code to compromise a database. 
+
+* Strangers: Users which a user doesn't follow.
+
+* Watching: If certain users are watching an activity type (i.e. musicals), they will be alerted when that type of activity is coming up.
+
+* Encryption : The process of encoding a message or information in such a way that only authorized parties can access it 
+
+* HTTPS : HTTPS (HTTP Secure) is an adaptation of the Hypertext Transfer Protocol (HTTP) for secure communication over a computer network, and is widely used on the Internet. In HTTPS, the communication protocol is encrypted by Transport Layer Security (TLS), or formerly, its predecessor, Secure Sockets Layer (SSL).
+
+* Cross site scripting : Injecting malicious Javascript code.
+
+* Hijacking : Stealing someone's session ID and pretending as the victim. Guessable session ID's can lead to session hijacking.
+
+* Semantic Search: A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
+
+***
+
 # 1.Functional Requirements
 
 ## 1.1 System Requirements
@@ -134,20 +182,4 @@
 ## 2.7 Documentation / Coding Style
 * 2.7.1 Documentation and coding style should be consistent with the standard of the language used. For example, if Python will be used for back-end, PEP-8 style guide should be followed.
 
-***
 
-## Glossary
-
-* Strangers: Users which a user doesn't follow.
-
-* Watching: If certain users are watching an activity type (i.e. musicals), they will be alerted when that type of activity is coming up.
-
-* Encryption : The process of encoding a message or information in such a way that only authorized parties can access it 
-
-* HTTPS : HTTPS (HTTP Secure) is an adaptation of the Hypertext Transfer Protocol (HTTP) for secure communication over a computer network, and is widely used on the Internet. In HTTPS, the communication protocol is encrypted by Transport Layer Security (TLS), or formerly, its predecessor, Secure Sockets Layer (SSL).
-
-* Cross site scripting : Injecting malicious Javascript code.
-
-* Hijacking : Stealing someone's session ID and pretending as the victim. Guessable session ID's can lead to session hijacking.
-
-* Semantic Search : A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
