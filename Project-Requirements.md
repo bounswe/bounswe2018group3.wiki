@@ -1,34 +1,34 @@
 ## Glossary
 
-*Cultural event items: These stand for cultural events that come attached with tags, artist, date, price and venue. 
+* Cultural event items: These stand for cultural events that come attached with tags, artist, date, price and venue. 
 
-*Tag: A categoric designation that attaches to various items.
+* Tag: A categorical designation that attaches to various items.
 
-*Semantic tags: These are tags that take meaning and content into account.
+* Semantic tags: These are tags that take meaning and content into account.
 
-*Basic or advanced search: This permits users to search for events and users. 
+* Basic or advanced search: This permits users to search for events and users. 
 
-*Recommend: This feature recommends specific events to a particular user based on their event history, interests and users they follow.
+* Recommend: This feature recommends specific events to a particular user based on their event history, interests and users they follow.
 
-*Follow: This permits users to follow other users or events
+* Follow: This permits users to follow other users or events
 
-*Interests: Tags that are of interest to the user.
+* Interests: Tags that are of interest to the user.
 
-*Sign up: When a user registers by providing necessary personal information.
+* Sign up: When a user registers by providing necessary personal information.
 
-*Log in: When a user logs in to the system with the information they provided signing up.
+* Log in: When a user logs in to the system with the information they provided signing up.
 
-*Profile: Display of data associated with a particular user. This is unique to each user.
+* Profile: Display of data associated with a particular user. This is unique to each user.
 
-*Notification: This permits users to be notified of certaint events.
+* Notification: This permits users to be notified of certaint events.
 
-*Color schemes: A grouping of colors used for the site.
+* Color schemes: A grouping of colors used for the site.
 
-*Block: This permits users to block certain events.
+* Block: This permits users to block certain events.
 
-*Share: This permits users to share events with other users.
+* Share: This permits users to share events with other users.
 
-*SQL injection: When an attacker injects malicious SQL code to compromise a database. 
+* SQL injection: When an attacker injects malicious SQL code to compromise a database. 
 
 * Strangers: Users which a user doesn't follow.
 
