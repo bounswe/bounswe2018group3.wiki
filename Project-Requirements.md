@@ -92,7 +92,7 @@
 #### 1.2.1.1 Registration and Login
 * 1.2.1.1.1 Users shall be able to **sign up** by providing necessary personal information.
 * 1.2.1.1.2 Users shall be able to **sign up** by linking their Facebook account. 
-* 1.2.1.1.3 Registered users shall be able to **log in** using the method they [**signed up**](https://github.com/bounswe/bounswe2018group3/wiki/Project-Requirements#Glossary).
+* 1.2.1.1.3 Registered users shall be able to **log in** using the method they [**signed up**](https://github.com/bounswe/bounswe2018group3/wiki/Project-Requirements#glossary).
 * 1.2.1.1.4 Users shall be able to reset their passwords via a secure e-mail.
 
 #### 1.2.1.2 Profiles 
