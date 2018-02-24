@@ -12,7 +12,7 @@
 
 * <a name="follow"></a> Follow: This permits users to follow other users or events
 
-* <a name="interests"></a> Interests: Tags that are of interest to the user.
+* <a name="interest"></a> Interests: Tags that are of interest to the user.
 
 * <a name="signup"></a>Sign up: When a user registers by providing necessary personal information.
 
