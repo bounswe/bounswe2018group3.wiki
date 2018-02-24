@@ -94,6 +94,7 @@
 * 1.2.1.1.2 Users shall be able to [sign up](#signup) by linking their Facebook account. 
 * 1.2.1.1.3 Registered users shall be able to [log in](#login) using the method they [signed up](#signup).
 * 1.2.1.1.4 Users shall be able to reset their passwords via a secure e-mail.
+* 1.2.1.1.5 Users shall be able to verify their profiles.
 
 #### 1.2.1.2 Profiles 
 * 1.2.1.2.1 Users shall be able to customize their [profiles](#profile) by changing/adding profile photos, and including a short bio and/or personal details.
