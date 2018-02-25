@@ -1,1 +1,1 @@
-You can find Project plan [here](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/BOUNSWE03.pdf)
+You can find our Project plan [here](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/BOUNSWE03.pdf).
