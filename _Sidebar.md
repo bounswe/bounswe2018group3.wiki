@@ -26,7 +26,7 @@
 
 # **Contribution**
 * [Creating Issues](https://github.com/bounswe/bounswe2018group3/wiki/Creating-Issues)
-* [Meeting Template](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-Template)
+* [Meeting Notes Template](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-Notes-Template)
 
 # **Project Requirements**
 * [Requirements](https://github.com/bounswe/bounswe2018group3/wiki/Project-Requirements)
