@@ -17,9 +17,9 @@
 * [Meeting #4 - TBA]()
 * [Customer Meeting #1 - 15.02.2018](https://github.com/bounswe/bounswe2018group3/wiki/Customer-Meeting-%231---15.02.2018)
 
-# **Communication Plan**
+# **Project**
 * [Communication Plan](https://github.com/bounswe/bounswe2018group3/wiki/Communication-Plan)
-
+* [Project Plan](https://github.com/bounswe/bounswe2018group3/wiki/Project-Plan)
 # **Research**
 * [Git](https://github.com/bounswe/bounswe2018group3/wiki/Git)
 * [Favourite GitHub Repositories](https://github.com/bounswe/bounswe2018group3/wiki/Favourite-GitHub-Repositories)
