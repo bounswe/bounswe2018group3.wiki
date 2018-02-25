@@ -13,25 +13,25 @@
 * Furkan Enes Yalçın
 * Oğuzhan Yetimoğlu
 
-# Preparation Before Meeting
-* We have discussed some questions that we might want to ask in the meeting.
+# 1. Preparation Before Meeting
+* 1.1. We have discussed some questions that we might want to ask in the meeting.
 
-# Agenda
-* Discussion about the project description.
-* Clarification of requirement categories.
-* Asking for some feedback to our customer about the work that we have carried out until that time.
-* Annotation format.
+# 2. Agenda
+* 2.1. Discussion about the project description.
+* 2.2. Clarification of requirement categories.
+* 2.3. Asking for some feedback to our customer about the work that we have carried out until that time.
+* 2.4. Annotation format.
  
 
-# Outcomes
-* We confirmed that our categorization of requirements is good.
-* After the feedback from our customer, we realized that we can improve our Wiki home page and our Git tutorial.
-* We decided to use a well structured enumeration in our meeting notes.
+# 3. Outcomes
+* 3.1. We confirmed that our categorization of requirements is good.
+* 3.2. After the feedback from our customer, we realized that we can improve our Wiki home page and our Git tutorial.
+* 3.3. We decided to use a well structured enumeration in our meeting notes.
    
 
-# TO-DO list
-* Enumerate all the meeting notes.  
-* Improve the Wiki home page.
-* Improve the Git page.
+# 4. TO-DO list
+* 4.1. Enumerate all the meeting notes.  
+* 4.2. Improve the Wiki home page.
+* 4.3. Improve the Git page.
 
 Distribution of these tasks among group members will be clarified in our next meeting on Monday.
