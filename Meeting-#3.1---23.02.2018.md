@@ -11,25 +11,25 @@
 * Anıl Can Kara
 * Oğuzhan Yetimoğlu
 
-# Preparation Before Meeting
-* Project Description is read by all group members.
+# 1. Preparation Before Meeting
+* 1.1. Project Description is read by all group members.
 
-# Agenda
-* Figuring out how to make a Project Plan.
-* Figuring out how to make a Gantt Chart.
-* Finding proper tool to make Gantt Chart.
+# 2. Agenda
+* 2.1. Figuring out how to make a Project Plan.
+* 2.2. Figuring out how to make a Gantt Chart.
+* 2.3. Finding proper tool to make Gantt Chart.
 
-# Outcomes
-* We decided that project plan should be prepared in Google drive.
-* We decided that we will use "Project Libre" tool to make Gantt Chart .
+# 3. Outcomes
+* 3.1. We decided that project plan should be prepared in Google drive.
+* 3.2. We decided that we will use "Project Libre" tool to make Gantt Chart .
 
-# TO-DO list
-* Prepare Gantt Chart.
+# 4. TO-DO list
+* 4.1. Prepare Gantt Chart.
 
    **Deadline:** 25.02 23:59 **Assignee:** Anıl Can Kara, Umutcan Uvut, Özge Dinçsoy, Recep Deniz Aksoy.
-* Revise and edit the requirements according to non-implemented parts of Meriç's feedback.
+* 4.2. Revise and edit the requirements according to non-implemented parts of Meriç's feedback.
 
    **Deadline:** 25.02 23:59 **Assignees:** Onur Varkıvanç.
-* Writing the meeting notes.
+* 4.3. Writing the meeting notes.
 
    **Deadline:** 25.02 23:59 **Assignee:** Oğuzhan Yetimoğlu.
