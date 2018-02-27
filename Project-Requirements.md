@@ -1,48 +1,48 @@
 ## Glossary
 
-* <a name="culturalevent"></a> Cultural event items: These stand for cultural events that come attached with tags, artist, date, price and venue. 
+* <a name="culturalevent"></a> **Cultural event items**: These stand for cultural events that come attached with tags, artist, date, price and venue. 
 
-* <a name="tag"></a> Tag: A categorical designation that attaches to various items.
+* <a name="tag"></a> **Tag**: A categorical designation that attaches to various items.
 
-* <a name="semantictag"></a> Semantic tags: These are tags that take meaning and content into account.
+* <a name="semantictag"></a> **Semantic tags**: These are tags that take meaning and content into account.
 
-* <a name="basicsearch"></a> Basic or advanced search: This permits users to search for events and users. 
+* <a name="basicsearch"></a> **Basic or advanced search**: This permits users to search for events and users. 
 
-* <a name="recommend"></a> Recommend: This feature recommends specific events to a particular user based on their event history, interests and users they follow.
+* <a name="recommend"></a> **Recommend**: This feature recommends specific events to a particular user based on their event history, interests and users they follow.
 
-* <a name="follow"></a> Follow: This permits users to follow other users or events
+* <a name="follow"></a> **Follow**: This permits users to follow other users or events
 
-* <a name="interest"></a> Interests: Tags that are of interest to the user.
+* <a name="interest"></a> **Interests**: Tags that are of interest to the user.
 
-* <a name="signup"></a>Sign up: When a user registers by providing necessary personal information.
+* <a name="signup"></a>**Sign up**: When a user registers by providing necessary personal information.
 
-* <a name="login"></a>Log in: When a user logs in to the system with the information they provided signing up.
+* <a name="login"></a>**Log in**: When a user logs in to the system with the information they provided signing up.
 
-* <a name="profile"></a>Profile: Display of data associated with a particular user. This is unique to each user.
+* <a name="profile"></a>**Profile**: Display of data associated with a particular user. This is unique to each user.
 
-* <a name="notification"></a>Notification: This permits users to be notified of certaint events.
+* <a name="notification"></a>**Notification**: This permits users to be notified of certaint events.
 
-* <a name="colorscheme"></a>Color schemes: A grouping of colors used for the site.
+* <a name="colorscheme"></a>**Color schemes**: A grouping of colors used for the site.
 
-* <a name="block"></a>Block: This permits users to block certain events.
+* <a name="block"></a>**Block**: This permits users to block certain events.
 
-* <a name="share"></a>Share: This permits users to share events with other users.
+* <a name="share"></a>**Share**: This permits users to share events with other users.
 
-* <a name="sqlinjection"></a>SQL injection: When an attacker injects malicious SQL code to compromise a database. 
+* <a name="sqlinjection"></a>**SQL injection**: When an attacker injects malicious SQL code to compromise a database. 
 
-* <a name="stranger"></a>Strangers: Users which a user doesn't follow.
+* <a name="stranger"></a>**Strangers**: Users which a user doesn't follow.
 
-* <a name="watch"></a>Watching: If certain users are watching an activity type (i.e. musicals), they will be alerted when that type of activity is coming up.
+* <a name="watch"></a>**Watching**: If certain users are watching an activity type (i.e. musicals), they will be alerted when that type of activity is coming up.
 
-* <a name="encyription"></a>Encryption : The process of encoding a message or information in such a way that only authorized parties can access it 
+* <a name="encyription"></a>**Encryption**: The process of encoding a message or information in such a way that only authorized parties can access it 
 
-* <a name="https"></a>HTTPS : HTTPS (HTTP Secure) is an adaptation of the Hypertext Transfer Protocol (HTTP) for secure communication over a computer network, and is widely used on the Internet. In HTTPS, the communication protocol is encrypted by Transport Layer Security (TLS), or formerly, its predecessor, Secure Sockets Layer (SSL).
+* <a name="https"></a>**HTTPS**: HTTPS (HTTP Secure) is an adaptation of the Hypertext Transfer Protocol (HTTP) for secure communication over a computer network, and is widely used on the Internet. In HTTPS, the communication protocol is encrypted by Transport Layer Security (TLS), or formerly, its predecessor, Secure Sockets Layer (SSL).
 
-* <a name="crosssitescripting"></a>Cross site scripting : Injecting malicious Javascript code.
+* <a name="crosssitescripting"></a>**Cross site scripting**: Injecting malicious Javascript code.
 
-* <a name="hijacking"></a>Hijacking : Stealing someone's session ID and pretending as the victim. Guessable session ID's can lead to session hijacking.
+* <a name="hijacking"></a>**Hijacking**: Stealing someone's session ID and pretending as the victim. Guessable session ID's can lead to session hijacking.
 
-* <a name="semanticsearch"></a>Semantic Search: A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
+* <a name="semanticsearch"></a>**Semantic Search**: A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
 
 ***
 
