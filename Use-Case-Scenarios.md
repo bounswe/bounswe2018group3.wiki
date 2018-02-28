@@ -11,3 +11,11 @@ Mikail is a student at Boğaziçi University. He is 19 years old. He has a tight
 He is greeted with the homepage of the website which suggest him that he should sign up. He signs up with his Facebook account. He wants to make a search. He discovers the tag system of the website and happy to use it to make his search more accurate. He select tags “concert”, “Istanbul”,  “new age rock”, “heavy metal”, “indie rock”, “hip hop”, “ethnic music”, “classical music” and begins his search. He sorts result according to price of the tickets to the concerts then selects a concert to go and marks himself as going.
  
 At the concert he meets with new friends which makes him feel a little less lonely in this meaningless world full of chaos and disorder. He is happy now.
+
+### Bulent, Registered User
+
+Bulent is a young professional with a hectic work schedule. Even though he has disposable income and a small circle of friends, he has a hard time finding exhibitions that everybody in this group will agree to attend. 
+
+While searching online for upcoming exhibitions in his neighborhood, he comes across an ad about a  social platform for cultural activities in a google search. Excited, he signs up via Facebook and gets his friends to sign up as well. After following them and other friends, he picks some tags as his interests like "Exhibitions in Ankara," "20th-Century Art," "Absurdism," waiting for recommendations based on his interests and people he follows. 
+
+Bulent finally gets a good recommendation, goes to the event page and sees a sampler of paintings on exhibit. He sees the website supports annotations and happily clicks to learn more about these paintings, including date, symbolisms and references. He messages his friends who all agree to go with him. 
