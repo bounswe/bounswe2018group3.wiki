@@ -85,6 +85,10 @@
 * **1.1.4.5** Annotations shall include links.
     * **1.1.4.5.1** The links shall be able to refer to semantic resources for providing more detailed information about the story.
 
+### 1.1.5 Admin Panel
+* **1.1.5.1** Admins shall be able to add,delete and edit content through admin panel.
+* **1.1.5.2** Admins shall be able to have the right of banning users and events.
+
 ## 1.2 User Requirements
 
 ### 1.2.1 Registered Users
