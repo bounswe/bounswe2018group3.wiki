@@ -1,14 +1,14 @@
 ###  Sena, Registered User
 
 Sena is an organizer. She is working with some musicians and theaters in Bursa and İstanbul. She wants to advertise the activities, concerts and theater plays, to the local people around Bursa and İstanbul with the app. İncesaz will perform a concert in Nilüfer, Bursa so she opens the app in order to make a new event. She clicks the log-in button. After she signs in, she is directed to home page. She clicks “New Event” button in the home page. She chooses event type as "Musical Event".
-She enters the musician name as İncesaz, location as Nilüfer, Bursa , date as 5 March, 2018, 21:00, price as 30₺, and add some tags like music, concert etc. 
-Thanks to this app, all tickects are sold and Sena felt very happy.
+She enters the musician name as İncesaz, location as Nilüfer, Bursa , date as 5 March, 2018, 21:00, price as 30₺, and adds some tags like music, concert etc. 
+Thanks to this app, all tickets are sold and Sena felt very happy.
 
 ### Mikail Aydakayar (Firstly Guest, then Registered User)
 
-Mikail is a student at Boğaziçi University. He is 19 years old. He has a tight budget and unique taste in music. Since he  is new at the school, he doesn't have much friends to go to concerts with or discuss his most and least favorite singles.  He opens up a new website which he saw on the Twitter lately with a slight hope to find a concert which he might like and find new friends at the concert.
+Mikail is a student at Boğaziçi University. He is 19 years old. He has a tight budget and unique taste in music. Since he  is new at the school, he doesn't have many friends to go to concerts with or discuss his most and least favorite singles.  He opens up a new website which he saw on the Twitter lately with a slight hope to find a concert which he might like and find new friends at the concert.
 
-He is greeted with the homepage of the website which suggest him that he should sign up. He signs up with his Facebook account. He wants to make a search. He discovers the tag system of the website and happy to use it to make his search more accurate. He select tags “concert”, “Istanbul”,  “new age rock”, “heavy metal”, “indie rock”, “hip hop”, “ethnic music”, “classical music” and begins his search. He sorts result according to price of the tickets to the concerts then selects a concert to go and marks himself as going.
+He is greeted with the homepage of the website which suggests him that he should sign up. He signs up with his Facebook account. He wants to make a search. He discovers the tag system of the website and happy to use it to make his search more accurate. He select tags “concert”, “Istanbul”,  “new age rock”, “heavy metal”, “indie rock”, “hip hop”, “ethnic music”, “classical music” and begins his search. He sorts result according to price of the tickets to the concerts then selects a concert to go and marks himself as going.
  
 At the concert he meets with new friends which makes him feel a little less lonely in this meaningless world full of chaos and disorder. He is happy now.
 
@@ -18,4 +18,4 @@ Bulent is a young professional with a hectic work schedule. Even though he has d
 
 While searching online for upcoming exhibitions in his neighborhood, he comes across an ad about a  social platform for cultural activities in a google search. Excited, he signs up via Facebook and gets his friends to sign up as well. After following them and other friends, he picks some tags as his interests like "Exhibitions in Ankara," "20th-Century Art," "Absurdism," waiting for recommendations based on his interests and people he follows. 
 
-Bulent finally gets a good recommendation, goes to the event page and sees a sampler of paintings on exhibit. He sees the website supports annotations and happily clicks to learn more about these paintings, including date, symbolisms and references. He messages his friends who all agree to go with him. 
+Bulent finally gets a good recommendation, goes to the event page and sees a sample of paintings on exhibit. He sees the website supports annotations and happily clicks to learn more about these paintings, including date, symbolisms and references. He messages his friends who all agree to go with him. 
