@@ -44,6 +44,8 @@
 
 * <a name="semanticsearch"></a>**Semantic Search**: A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
 
+* <a name="adminpanel"></a>**Admin Panel**: Administrative user utilizes this to supervise the website and content therein. 
+
 ***
 
 # 1.Functional Requirements
@@ -86,7 +88,7 @@
     * **1.1.4.5.1** The links shall be able to refer to semantic resources for providing more detailed information about the story.
 
 ### 1.1.5 Admin Panel
-* **1.1.5.1** Admins shall be able to add,delete and edit content through admin panel.
+* **1.1.5.1** Admins shall be able to add,delete and edit content through [admin panel](#adminpanel).
 * **1.1.5.2** Admins shall be able to have the right of banning users and events.
 
 ## 1.2 User Requirements
