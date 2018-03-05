@@ -29,7 +29,7 @@
 
 2. He wants to make a search. He discovers the tag system and uses it to make his search more accurate. He sorts results.
 
-![And gallantly he chickened out.](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/mock_ups/mobile_sign_up.png)
+![And gallantly he chickened out.](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/mock_ups/mobile_search_screen.png)
 
 ### Bülent Kızılgerdan:
 1. Bülent login to Robin on his notebook.
