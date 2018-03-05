@@ -36,6 +36,7 @@
 * 3.4. Adding group photo to our repo.
 * 3.5. As a result of the feedback of our customer, we decided to add more issues and do more discussions in github.
 * 3.6. We decided to update our project plan and add arrows between duties.
+* 3.7. We met and took a photo in order to add it to our repo.
 
 [comment]: # (Do not forget to assign valid deadlines!)
 # 4. TO-DO list
