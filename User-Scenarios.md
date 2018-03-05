@@ -1,9 +1,20 @@
-###  Sena, Registered User
-
-Sena is an organizer. She is working with some musicians and theaters in Bursa and İstanbul. She wants to advertise the activities, concerts and theater plays, to the local people around Bursa and İstanbul with the app. İncesaz will perform a concert in Nilüfer, Bursa so she opens the app in order to make a new event. She clicks the log-in button. After she signs in, she is directed to home page. She clicks “New Event” button in the home page. She chooses event type as "Musical Event".
+## 1. Registered User
+### Persona
+**ID: 0**
+* Sena Korkmaz, 27 years old.
+* Organizer.
+* Lives in Hisarüstü, İstanbul.
+* Works in İstanbul and Bursa. 
+### Story
+She is working with some musicians and theaters in Bursa and İstanbul. She wants to advertise the activities, concerts and theater plays, to the local people around Bursa and İstanbul with the app. İncesaz will perform a concert in Nilüfer, Bursa so she opens the app in order to make a new event. She clicks the log-in button. After she signs in, she is directed to home page. She clicks “New Event” button in the home page. She chooses event type as "Musical Event".
 She enters the musician name as İncesaz, location as Nilüfer, Bursa , date as 5 March, 2018, 21:00, price as 30₺, and adds some tags like music, concert etc. 
-Thanks to this app, all tickets are sold and Sena felt very happy.
-
+### Acceptance Criteria
+* She wants to create and event with its price and location.(Requirement 1.1.1, 1.2.1.7.1)
+* She wants to advertice her activity in other platforms too.(Requirement 1.2.1.7.6)
+* She wants to follow her activity with her mobile phone too.(Requirement 2.1.4, 2.5.1)
+* She wants to see how many people will attend the event.(Requirement 1.2.1.7.2)
+* She wants to have verified profile so that customers can rely on the events and increase participation.(1.2.1.1.5)
+----
 ### Mikail Aydakayar (Firstly Guest, then Registered User)
 
 Mikail is a student at Boğaziçi University. He is 19 years old. He has a tight budget and unique taste in music. Since he  is new at the school, he doesn't have many friends to go to concerts with or discuss his most and least favorite singles.  He opens up a new website which he saw on the Twitter lately with a slight hope to find a concert which he might like and find new friends at the concert.
