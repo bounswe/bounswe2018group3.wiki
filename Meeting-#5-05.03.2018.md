@@ -9,8 +9,10 @@
 # Attendees:
 * Recep Deniz Aksoy (Communicator)
 * Özge Dinçsoy (Notetaker)
+* Anıl Can Kara
 * Ali Uslu
 * Umutcan Uvut 
+* Onur Varkıvanç
 * Furkan Enes Yalçın 
 * Oğuzhan Yetimoğlu
 * A. Emre Yılmaz
