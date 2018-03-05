@@ -47,6 +47,8 @@
 4. He searches for a friend and views his profile.
 
 ![Furkan you are a pretty good Knight who says Ni!](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/mock_ups/desktop_search.png)
+
 5. Views it.
+
 ![Also thanks!]
 (https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/mock_ups/desktop_profile.png)
