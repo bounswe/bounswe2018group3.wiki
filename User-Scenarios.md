@@ -10,7 +10,7 @@ She is working with some musicians and theaters in Bursa and İstanbul. She want
 She enters the musician name as İncesaz, location as Nilüfer, Bursa , date as 5 March, 2018, 21:00, price as 30₺, and adds some tags like music, concert etc. 
 ### Acceptance Criteria
 * She wants to create and event with its price and location.(Requirement 1.1.1, 1.2.1.7.1)
-* She wants to advertice her activity in other platforms too.(Requirement 1.2.1.7.6)
+* She wants to advertise her activity in other platforms too.(Requirement 1.2.1.7.6)
 * She wants to follow her activity with her mobile phone too.(Requirement 2.1.4, 2.5.1)
 * She wants to see how many people will attend the event.(Requirement 1.2.1.7.2)
 * She wants to have verified profile so that customers can rely on the events and increase participation.(1.2.1.1.5)
@@ -23,10 +23,28 @@ He is greeted with the homepage of the website which suggests him that he should
  
 At the concert he meets with new friends which makes him feel a little less lonely in this meaningless world full of chaos and disorder. He is happy now.
 
-### Bulent, Registered User
-
+----
+### Bulent Kizilgerdan, Registered User
+## 1. Registered User, Attendee
+### Persona
+**ID: 2**
+* Bulent, 33 years old.
+* Young professional
+* Registered User, Attendee
+* Lives and works in Ankara
+### Story
+As an art buff, I am looking for new exhibitions that conform to my tastes so that I can be spend quality time with my friends and have a good time. 
+### Scenario
 Bulent is a young professional with a hectic work schedule. Even though he has disposable income and a small circle of friends, he has a hard time finding exhibitions that everybody in this group will agree to attend. 
 
-While searching online for upcoming exhibitions in his neighborhood, he comes across an ad about a  social platform for cultural activities in a google search. Excited, he signs up via Facebook and gets his friends to sign up as well. After following them and other friends, he picks some tags as his interests like "Exhibitions in Ankara," "20th-Century Art," "Absurdism," waiting for recommendations based on his interests and people he follows. 
+While searching online for upcoming exhibitions in his neighborhood, he comes across an ad about a social platform for cultural activities in a google search. Excited, he signs up via Facebook and gets his friends to sign up as well. After following them and other friends, he picks some tags as his interests like "Exhibitions in Ankara," "20th-Century Art," "Absurdism," waiting for recommendations based on his interests and people he follows. 
 
-Bulent finally gets a good recommendation, goes to the event page and sees a sample of paintings on exhibit. He sees the website supports annotations and happily clicks to learn more about these paintings, including date, symbolisms and references. He messages his friends who all agree to go with him. 
+Bulent finally gets a good recommendation, goes to the event page and sees a sample of paintings on exhibit. He sees the website supports annotations and happily clicks to learn more about these paintings, including date, symbolisms and references. He messages his friends who all agree to go with him.
+### Acceptance Criteria 
+* Sign up with Facebook (Requirement 1.2.1.1.2)
+* Follow other users (Requirement 1.2.1.2.4)
+* Add tags to profile (Requirement 1.2.1.5.2)
+* Get recommendations (Requirements 1.1.3.1, 1.1.3.2)
+* Visit event page created by other user (Requirement 1.2.1.7.1)
+* Use annotations (Requirement 1.2.1.7.3, 1.1.4 with all sub-articles)
+* Message other users (Requirement 1.2.1.3.1)
