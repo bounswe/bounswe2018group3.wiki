@@ -51,7 +51,7 @@ Later that week, he falls in love with somebody he meets at the concert. Then he
 * Registered User, Attendee
 * Lives and works in Ankara
 ### Story
-As an art buff, I am looking for new exhibitions that conform to my tastes so that I can be spend quality time with my friends and have a good time. 
+As an art buff, I am looking for new exhibitions that conform to my tastes so that I can spend quality time with my friends. 
 ### Scenario
 Bulent is a young professional with a hectic work schedule. Even though he has disposable income and a small circle of friends, he has a hard time finding exhibitions that everybody in this group will agree to attend. 
 
