@@ -15,9 +15,19 @@ She enters the musician name as İncesaz, location as Nilüfer, Bursa , date as 
 * She wants to see how many people will attend the event.(Requirement 1.2.1.7.2)
 * She wants to have verified profile so that customers can rely on the events and increase participation.(1.2.1.1.5)
 ----
-### Mikail Aydakayar (Firstly Guest, then Registered User)
 
-Mikail is a student at Boğaziçi University. He is 19 years old. He has a tight budget and unique taste in music. Since he  is new at the school, he doesn't have many friends to go to concerts with or discuss his most and least favorite singles.  He opens up a new website which he saw on the Twitter lately with a slight hope to find a concert which he might like and find new friends at the concert.
+### Persona
+**ID: 1**
+* Mikail Aydakayar, 19 years old.
+* Student.
+* Lives in Kilyos, İstanbul.
+
+### Story
+As a new student, I want to go to free or low cost concerts which I will like so that I can have a good time and meet new people. 
+
+### Scenario
+
+He has a tight budget and unique taste in music. Since he  is new at the school, he doesn't have many friends to go to concerts with or discuss his most and least favorite singles.  He opens up a new website which he saw on the Twitter lately with a slight hope to find a concert which he might like and find new friends at the concert.
 
 He is greeted with the homepage of the website which suggests him that he should sign up. He signs up with his Facebook account. He wants to make a search. He discovers the tag system of the website and happy to use it to make his search more accurate. He select tags “concert”, “Istanbul”,  “new age rock”, “heavy metal”, “indie rock”, “hip hop”, “ethnic music”, “classical music” and begins his search. He sorts result according to price of the tickets to the concerts then selects a concert to go and marks himself as going.
  
