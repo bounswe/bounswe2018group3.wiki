@@ -29,9 +29,17 @@ As a new student, I want to go to free or low cost concerts which I will like so
 
 He has a tight budget and unique taste in music. Since he  is new at the school, he doesn't have many friends to go to concerts with or discuss his most and least favorite singles.  He opens up a new website which he saw on the Twitter lately with a slight hope to find a concert which he might like and find new friends at the concert.
 
-He is greeted with the homepage of the website which suggests him that he should sign up. He signs up with his Facebook account. He wants to make a search. He discovers the tag system of the website and happy to use it to make his search more accurate. He select tags “concert”, “Istanbul”,  “new age rock”, “heavy metal”, “indie rock”, “hip hop”, “ethnic music”, “classical music” and begins his search. He sorts result according to price of the tickets to the concerts then selects a concert to go and marks himself as going.
+He is greeted with the homepage of the website which suggests him that he should sign up. He signs up with his Facebook account. He wants to make a search. He discovers the tag system of the website and happy to use it to make his search more accurate. He select tags “concert”, “Istanbul”,  “new age rock”, “heavy metal”, “indie rock”, “hip hop”, “ethnic music”, “classical music” and begins his search. He sorts result according to price of the tickets to the concerts then selects a concert to go and marks himself as going. He also marks "new age rock" tag as watching so that he can attend later events.
  
 At the concert he meets with new friends which makes him feel a little less lonely in this meaningless world full of chaos and disorder. He is happy now.
+
+Later that week, he falls in love with somebody he meets at the concert. Then he expresses his eternal love for her but she doesn't feel the same way. So, in order to cope with the crippling pain he feels, he decides to block her on all social media, Robin included. 
+
+### Acceptance Criteria
+* Sign up with Facebook (Requirement 1.2.1.1.2)
+* Searching events with tags (Requirement 1.2.1.6.2) 
+* Watching a tag. (Requirement 1.2.1.4.1)
+* Blocking a user. (Requirement 1.2.1.4.2)
 
 ----
 ### Bulent Kizilgerdan, Registered User
