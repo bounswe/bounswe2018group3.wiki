@@ -42,7 +42,7 @@
 
 3. He goes to the event page and sees a sample of paintings on exhibit. He clicks to learn more about these paintings, including date, symbolisms and references via annotaitons.
 
-![Bravest of the brave, Sir Robin!](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/mock_ups/desktop_event_page.png)
+![Bravest of the brave, Sir Robin!](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/mock_ups/desktop_event_page.jpg)
 
 4. He searches for a friend and views his profile.
 
