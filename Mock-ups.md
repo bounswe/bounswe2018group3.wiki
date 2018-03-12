@@ -18,7 +18,7 @@
 
 5. She finishes the creation of event and can now see it.
 
-!["I never!"](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/mock_ups/mobile_created_event.png)
+!["I never!"](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/mock_ups/mobile_created_event_v2.png)
 
 
 ### Mikail Aydakayar:
@@ -30,6 +30,14 @@
 2. He wants to make a search. He discovers the tag system and uses it to make his search more accurate. He sorts results.
 
 ![And gallantly he chickened out.](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/mock_ups/mobile_search_screen.png)
+
+3. He discovers the tag system and uses it to make his search more accurate. He sorts results.
+
+![](https://github.com/bounswe/bounswe2018group3/rsrc/mock_ups/mobile_search_page_with_tags.png)
+
+4. He decides to block a celebrity who he thinks he has met with at a concert last week.
+
+![](https://github.com/bounswe/bounswe2018group3/rsrc/mock_ups/mobile_profil_of_others.png)
 
 ### Bülent Kızılgerdan:
 1. Bülent login to Robin on his notebook.
