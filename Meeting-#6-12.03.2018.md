@@ -22,12 +22,13 @@
 # 3. Outcomes
 * 3.1. We decided that there should be subgroups for different parts of the task.
 * 3.2. The task is divided into 6 parts:
-      * Determining the classes that should be included in our project.
-      * Specifying the fields and functions of these classes.
-      * Constructing the structure of the class diagram.
-      * Creating the class diagram by using the tool.
-      * Determining the structure of sequence diagram.
-      * Creating the sequence diagram using the tool.
+
+      1- Determining the classes that should be included in our project.
+      2- Specifying the fields and functions of these classes.
+      3- Constructing the structure of the class diagram.
+      4- Creating the class diagram by using the tool.
+      5- Determining the structure of sequence diagram.
+      6- Creating the sequence diagram using the tool.
 * 3.3. We decided to make sure that there is nothing missing up to that week.
 * 3.4. We decided to have a research about UML diagrams before actually creating them.
 
