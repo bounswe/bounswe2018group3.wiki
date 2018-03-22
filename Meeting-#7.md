@@ -23,9 +23,9 @@ Date/Time: 20.03.2018 / 18:00
 
 # 3. Outcomes
 * 3.1. Groups are formed from attendees.
-  * 3.1.1 **Group 1: ** Furkan Enes Yalçın, Özge Dinçsoy, Umutcan Uvut, Recep Deniz Aksoy.
-  * 3.1.2 **Group 2: ** Onur Varkıvanç, Anıl Can Kara, Umutcan Uvut, Oğuzhan Yetimoğlu, Ali Uslu.
-  * 3.1.3 **Group 3: ** Recep Deniz Aksoy & anyone else who will be available on Sunday.
+  * 3.1.1 Group 1: Furkan Enes Yalçın, Özge Dinçsoy, Umutcan Uvut, Recep Deniz Aksoy.
+  * 3.1.2 Group 2: Onur Varkıvanç, Anıl Can Kara, Umutcan Uvut, Oğuzhan Yetimoğlu, Ali Uslu.
+  * 3.1.3 Group 3: Recep Deniz Aksoy & anyone else who will be available on Sunday.
 * 3.2. All attendees confirmed that they will be able to attend the meeting they were assigned to.
 
 # 4. TO-DO list
