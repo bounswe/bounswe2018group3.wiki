@@ -35,8 +35,8 @@ Date/Time: 20.03.2018 / 18:00
 
 * 4.2. Producing sequence diagram. Meeting has been scheduled to 24/03, 14:00.
 
-   **Deadline:** 24/03 **Assignee:** Group 2.
+   **Deadline:** 24/03 **Assignees:** Group 2.
 
 * 4.3. Cross-checking diagrams.
 
-   **Deadline:** 25/03 23:00 **Assignee:** Group 3.
+   **Deadline:** 25/03 23:00 **Assignees:** Group 3.
