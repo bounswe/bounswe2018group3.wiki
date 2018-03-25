@@ -23,6 +23,8 @@
 # **Project**
 * [Communication Plan](https://github.com/bounswe/bounswe2018group3/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2018group3/wiki/Project-Plan)
+* [Class Diagram](https://github.com/bounswe/bounswe2018group3/wiki/Class-Diagram)
+
 # **Research**
 * [Git](https://github.com/bounswe/bounswe2018group3/wiki/Git)
 * [Favourite GitHub Repositories](https://github.com/bounswe/bounswe2018group3/wiki/Favourite-GitHub-Repositories)
