@@ -24,6 +24,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2018group3/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2018group3/wiki/Project-Plan)
 * [Class Diagram](https://github.com/bounswe/bounswe2018group3/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2018group3/wiki/Sequence-Diagrams)
 
 # **Research**
 * [Git](https://github.com/bounswe/bounswe2018group3/wiki/Git)
