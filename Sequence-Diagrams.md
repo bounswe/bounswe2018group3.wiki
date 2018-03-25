@@ -22,5 +22,8 @@
 # Following An User
 ![](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/Sequence%20Diagrams/follow_user.jpg)
 
+# Search for An Event
+![](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/Sequence%20Diagrams/search_event.jpeg)
+
 # Annotation
 ![](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/Sequence%20Diagrams/annotation.jpeg)
