@@ -21,3 +21,6 @@
 
 # Following An User
 ![](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/Sequence%20Diagrams/follow_user.jpg)
+
+# Annotation
+![](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/Sequence%20Diagrams/annotation.jpeg)
