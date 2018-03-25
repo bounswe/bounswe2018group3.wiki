@@ -10,6 +10,9 @@
 # Rate on An Event
 ![](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/Sequence%20Diagrams/Rate_on_an_event.jpg)
 
+# Rate An User
+![](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/Sequence%20Diagrams/rate_user.jpeg)
+
 # Comment on An Event
 ![](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/Sequence%20Diagrams/comment_on_an_event.jpg)
 
