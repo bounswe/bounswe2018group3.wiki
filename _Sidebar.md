@@ -19,6 +19,8 @@
 * [Meeting #5 - 05.03.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%235-05.03.2018)
 * [Meeting #6 - 12.03.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%236-12.03.2018)
 * [Meeting #7 - 20.03.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%237-20.03.2018)
+* [Meeting #8 - 26.03.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%238-26.03.2018)
+
 
 # **Project**
 * [Communication Plan](https://github.com/bounswe/bounswe2018group3/wiki/Communication-Plan)
