@@ -1,0 +1,8 @@
+![1](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/testcases/1_signup.png)
+![2](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/testcases/2_login.png)
+![3](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/testcases/3_searchevent.png)
+![4](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/testcases/4_createevent.png)
+![5](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/testcases/5_commentevent.png)
+![6](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/testcases/6_annotation.png)
+![7](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/testcases/7_followuser.png)
+![8](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/testcases/8_ratingevent.png)
