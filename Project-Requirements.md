@@ -137,9 +137,10 @@
 * **1.2.1.7.2** Users shall be able to mark upcoming events as "going" and past events as "attended".
 * **1.2.1.7.3** Users shall be able to annotate event information and multimedia added to an event page with explanations, questions, answers, location  and links.
 * **1.2.1.7.4** Users shall be able to see highly voted, nearby upcoming events in their personal homepage labelled with the [tags](#tag) they are watching.
-* **1.2.1.7.5** Users shall be able to rate or put comments reflecting their experience on cultural event pages.
-* **1.2.1.7.6** Users shall be able to [share](#share) cultural events.
-* **1.2.1.7.7** Users shall be able to [follow](#follow) cultural events.
+* **1.2.1.7.5** Users shall be able to rate reflecting their experience on cultural event pages.
+* **1.2.1.7.6** Users shall be able to put comments reflecting their experience on cultural event pages.
+* **1.2.1.7.7** Users shall be able to [share](#share) cultural events.
+* **1.2.1.7.8** Users shall be able to [follow](#follow) cultural events.
 
 #### 1.2.1.8 User Interface
 * **1.2.1.8.1** Users should be able to change the website’s [colour scheme](#colorscheme).
