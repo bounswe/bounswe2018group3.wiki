@@ -1,7 +1,7 @@
 # **CMPE 352 - Group 3**
 Welcome to our Wiki! 
 
-Our project is creating a social platform for people who like to attend cultural activities. You can find the detailed description [here](https://github.com/bounswe/bounswe2018group3/blob/master/CulturalActivitiesProjectDescription.pdf). The features of our project will be determined throughout this semester. 
+Our project is creating a social platform for people who like to attend cultural activities. You can find the detailed description [here](https://github.com/bounswe/bounswe2018group3/wiki/Project-Description). The features of our project will be determined throughout this semester. 
 
 For now, you can find all information about us and the project on the sidebar. 
 
