@@ -10,7 +10,7 @@
 * <strike>[A. Emre Yılmaz](https://github.com/bounswe/bounswe2018group3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
 * [Mustafa Şişik]
 * [Çağdaş Tombul]
-* [Uğurcan Arıkan]
+* [Uğurcan Arıkan](https://github.com/bounswe/bounswe2018group3/wiki/U%C4%9Furcan-Ar%C4%B1kan)
 
 # **Meeting Notes**
 * [Meeting #1 - 09.02.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%231---09.02.2018)
