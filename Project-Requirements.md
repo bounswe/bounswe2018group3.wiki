@@ -143,6 +143,7 @@
 * **1.2.1.7.6** Users shall be able to put comments reflecting their experience on cultural event pages.
 * **1.2.1.7.7** Users shall be able to [share](#share) cultural events.
 * **1.2.1.7.8** Users shall be able to [follow](#follow) cultural events.
+* **1.2.1.7.9** Users shall be able to see how many people will attend or attended an event.
 
 #### 1.2.1.8 User Interface
 * **1.2.1.8.1** Users should be able to change the website’s [colour scheme](#colorscheme).
