@@ -8,7 +8,7 @@
 * [Furkan Enes Yalçın](https://github.com/bounswe/bounswe2018group3/wiki/Furkan-Enes-Yalçın)
 * [Oğuzhan Yetimoğlu](https://github.com/bounswe/bounswe2018group3/wiki/O%C4%9Fuzhan-Yetimo%C4%9Flu)
 * <strike>[A. Emre Yılmaz](https://github.com/bounswe/bounswe2018group3/wiki/Abdurrahman-Emre-Y%C4%B1lmaz)
-* [Mustafa Şişik]
+* [Mustafa Şişik](https://github.com/bounswe/bounswe2018group3/wiki/Mustafa-%C5%9Ei%C5%9Fik)
 * [Çağdaş Tombul](https://github.com/bounswe/bounswe2018group3/wiki/%C3%87a%C4%9Fda%C5%9F-Tombul)
 * [Uğurcan Arıkan](https://github.com/bounswe/bounswe2018group3/wiki/U%C4%9Furcan-Ar%C4%B1kan)
 
