@@ -1,4 +1,4 @@
-# **CMPE 352 - Group 3**
+# **CMPE 451 - Group 3**
 Welcome to our Wiki! 
 
 Our project is creating a social platform for people who like to attend cultural activities. You can find the detailed description [here](https://github.com/bounswe/bounswe2018group3/wiki#a-social-platform-for-cultural-activities). The features of our project will be determined throughout this semester. 
@@ -18,7 +18,7 @@ For now, you can find all information about us and the project on the sidebar.
 
 
 ## A Social Platform for Cultural Activities
-### Cmpe352-451 Project Description
+### Project Description
 
 This project aims to create a social platform for people who like to attend
 cultural activities. It lets people control, share, and follow cultural
@@ -58,7 +58,7 @@ in a city or district.
 
 If the event is already passed, then the users should be able mark it as
 attended. If not, they should be able to mark it as will attend, may attend,
-or wont attend.
+or won't attend.
 
 There should also be a rating system. Both the users and the events 
 should be able to be voted and commented on. Comments should also be
