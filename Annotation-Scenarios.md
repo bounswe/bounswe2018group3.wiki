@@ -10,11 +10,11 @@ She enters the app and attends some group activities. She shares her memories ab
 _24 years old female. Traveller._
 ![](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/female-traveller-banner.jpg)
 She travels around the world. By using Robin, she can share the places she visits and annotate historical background of the places to that pictures.
+### Acceptance Criteria
 * Searching activities by using her location.
 * Sharing place photos.
 * Adding historical information about the photos.
 * Annotation of places with her special knowledge about the places.
-### Acceptance Criteria
 ## **Ali İnsan**
 _13 years old male. Musician._
 ![](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/ali-ihsan-altin-yuzugum-kirildi-kim-YQCQ_cover.jpg)
