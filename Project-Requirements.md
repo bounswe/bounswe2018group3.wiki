@@ -74,7 +74,6 @@
 * **1.1.2.3** Search function shall be used with more than one input.
 * **1.1.2.4** The results of a search shall be limited by the given location.
 * **1.1.2.5** The system shall support [semantic search](#semanticsearch).
-* **1.1.2.6** The system shall be able to search with parameters that include time intervals.
 
 ### 1.1.3 Recommendation
 
@@ -82,12 +81,15 @@
 * **1.1.3.2** The recommendation system shall work based on user’s event histories, users they [followed](#follow) and [interests](#interest).
 
 ### 1.1.4 Annotation
-* **1.1.4.1** The system shall support annotations.
-* **1.1.4.2** Annotations shall include explanations.
-* **1.1.4.3** Annotations shall include questions and answers.
-* **1.1.4.4** Annotations shall include geographical references.
-* **1.1.4.5** Annotations shall include links.
+* **1.1.4.1** All users shall be able to view annotations.
+* **1.1.4.2** Registered users shall be able to create, edit and delete annotations.
+* **1.1.4.3** Registered users shall be able annotate an image.
+    * **1.1.4.3.1** Users shall be able to select the fragments of the images for annotations.
+* **1.1.4.4** Registered users shall be able to annotate event descriptions.
+* **1.1.4.5** Registered users shall be able to include links in annotations.
     * **1.1.4.5.1** The links shall be able to refer to semantic resources for providing more detailed information about the story.
+* **1.1.4.6** Registered users shall be able to annotate geographical references.
+* **1.1.4.7** Registered users shall be able to include images in annotations.
 
 ### 1.1.5 Admin Panel
 * **1.1.5.1** Admins shall be able to add,delete and edit content through [admin panel](#adminpanel).
@@ -133,6 +135,8 @@
 * **1.2.1.6.4** Users shall be able to search and filter events by location.
 * **1.2.1.6.5** Users shall be able to filter their search by ratings.
 * **1.2.1.6.6** Users shall be able to search for events by applying date restrictions.
+* **1.2.1.6.7** Users shall be able to search to find annotations.
+* **1.2.1.6.8** Users shall be able to search with parameters that include time intervals.
 
 #### 1.2.1.7 Events and Event Pages
 * **1.2.1.7.1** Users shall be able to create event pages for both upcoming and past events.
