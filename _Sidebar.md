@@ -47,8 +47,8 @@
 * [Requirements](https://github.com/bounswe/bounswe2018group3/wiki/Project-Requirements)
 
 # **Milestones**
-* Milestone 1
-* Milestone 2
-* Milestone 3
-* Milestone 4
-* Milestone 5
+* [Milestone 1] (https://github.com/bounswe/bounswe2018group3/wiki/Milestone-1)
+* [Milestone 2] (https://github.com/bounswe/bounswe2018group3/wiki/Milestone-2)
+* [Milestone 3] (https://github.com/bounswe/bounswe2018group3/wiki/Milestone-3)
+* [Milestone 4] (https://github.com/bounswe/bounswe2018group3/wiki/Milestone-4)
+* [Milestone 5] (https://github.com/bounswe/bounswe2018group3/wiki/Milestone-5)
