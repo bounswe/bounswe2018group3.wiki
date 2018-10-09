@@ -1,5 +1,5 @@
 ***Objective***
-* With this milestone, the fifth part of the project will be delivered on Monday, 17th of December.
+* With this milestone, the fifth and the final part of the project will be delivered on Monday, 17th of December.
 
 ***Deliverables***
 
