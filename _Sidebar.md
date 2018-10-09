@@ -45,3 +45,10 @@
 
 # **Project Requirements**
 * [Requirements](https://github.com/bounswe/bounswe2018group3/wiki/Project-Requirements)
+
+# **Milestones**
+* Milestone 1
+* Milestone 2
+* Milestone 3
+* Milestone 4
+* Milestone 5
