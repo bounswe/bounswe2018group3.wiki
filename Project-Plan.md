@@ -1,1 +1,1 @@
-You can find our Project plan [here](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/Project%20Plan%20Gantt%20Chart%20(3Oct).pdf).
+You can find our Project plan [here](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/Project%20Plan%20Gantt%20Chart%20(9Oct).pdf).
