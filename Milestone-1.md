@@ -7,7 +7,6 @@
 
     *  Web Mockups
     *  Mobile Mockups
-    *  Revising Mockups
 
 * **Use-Case Scenarios and Use-Case Diagrams:**
     *   Use-Case Scenarios
