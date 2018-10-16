@@ -14,7 +14,7 @@
 
 * <a name="vote"></a> **Vote**: This permits users to upvote or downwote comments
 
-* <a name="interest"></a> **Interests**: Tags that are of interest to the user.
+* <a name="interest"></a> **Interests**: Topics that the user may want to give his attention or an event that the user may want to be involved with.
 
 * <a name="signup"></a>**Sign up**: When a user registers by providing necessary personal information.
 
@@ -26,7 +26,7 @@
 
 * <a name="colorscheme"></a>**Color schemes**: A grouping of colors used for the site.
 
-* <a name="block"></a>**Block**: This permits users to block certain events.
+* <a name="block"></a>**Block**: This permits users to not get any notifications from blocked events or disabling any kinds of interaction with blocked users such as messaging or viewing profile etc.
 
 * <a name="share"></a>**Share**: This permits users to share events with other users.
 
@@ -109,7 +109,7 @@
 #### 1.2.1.2 Profiles 
 * **1.2.1.2.1** Users shall be able to customize their [profiles](#profile) by changing/adding profile photos, and including a short bio and/or personal details.
 * **1.2.1.2.2** Users shall be able to see the [profiles](#profile) of other users.
-* **1.2.1.2.3** Users should be able to decide on who can see their [profiles](#profile) and who cannot.
+* **1.2.1.2.3** Users shall be able to [block](#block) other users.
 * **1.2.1.2.4** Users shall be able to [follow](#follow) other users.
 * **1.2.1.2.5** Users shall be able to rate and/or comment on other users.
 * **1.2.1.2.6** User [profiles](#profile) should contain a short list of events which the user has attended.
@@ -140,7 +140,7 @@
 
 #### 1.2.1.7 Events and Event Pages
 * **1.2.1.7.1** Users shall be able to create event pages for both upcoming and past events.
-* **1.2.1.7.2** Users shall be able to mark upcoming events as "going" and past events as "attended".
+* **1.2.1.7.2** Users shall be able to mark upcoming events as "going" or "not going" and past events as "attended".
 * **1.2.1.7.3** Users shall be able to annotate event information and multimedia added to an event page with explanations, questions, answers, location  and links.
 * **1.2.1.7.4** Users shall be able to see highly voted, nearby upcoming events in their personal homepage labelled with the [tags](#tag) they are watching.
 * **1.2.1.7.5** Users shall be able to rate reflecting their experience on cultural event pages.
@@ -154,7 +154,7 @@
 * **1.2.1.8.2** Users should be able to change to [night mode](#nightmode).
 
 #### 1.2.1.9 Comments
-* **1.2.1.9.1** Users shall be able to [vote](#vote) comments.
+* **1.2.1.9.1** Users shall be able to [vote](#vote) comments by upvoting or downvoting them.
 
 ### 1.2.2 Guest Users
 
