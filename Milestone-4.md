@@ -1,5 +1,5 @@
 ***Objective***
-* With this milestone, the fourth part of the project will be delivered on Wednesday, 7th of November.
+* With this milestone, the fourth part of the project will be delivered on Wednesday, 4th of December.
 
 ***Deliverables***
 
