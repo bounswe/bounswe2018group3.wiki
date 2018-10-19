@@ -1,5 +1,5 @@
 ***Objective***
-* With this milestone, the third part of the project will be delivered on Wednesday, 24th of October.
+* With this milestone, the third part of the project will be delivered on Wednesday, 30th of October.
 
 ***Deliverables***
 
