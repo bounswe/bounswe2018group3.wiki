@@ -9,7 +9,7 @@
 * [Uğurcan Arıkan](https://github.com/bounswe/bounswe2018group3/wiki/U%C4%9Furcan-Ar%C4%B1kan)
 
 # **Meeting Notes**
-*Fall*
+*Spring-2018*
 * [Meeting #1 - 09.02.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%231---09.02.2018)
 * [Meeting #2 - 12.02.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%232-12.02.2018)
 * [Customer Meeting #1 - 15.02.2018](https://github.com/bounswe/bounswe2018group3/wiki/Customer-Meeting-%231---15.02.2018)
@@ -21,7 +21,7 @@
 * [Meeting #7 - 20.03.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%237-20.03.2018)
 * [Meeting #8 - 26.03.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%238-26.03.2018)
 
-*Spring*
+*Fall-2018*
 * [Meeting #2.1 - 25.09.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-Notes-2.1)
 * [Meeting #2.2 - 02.10.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-Notes-2.2)
 * [Meeting #2.3 - 09.10.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-Notes-2.3)
