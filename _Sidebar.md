@@ -47,7 +47,7 @@
 * [Creating Issues](https://github.com/bounswe/bounswe2018group3/wiki/Creating-Issues)
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-Notes-Template)
 
-# **Project Requirements**
+# **Requirements**
 * [Requirements](https://github.com/bounswe/bounswe2018group3/wiki/Project-Requirements)
 
 # **Milestones**
