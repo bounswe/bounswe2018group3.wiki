@@ -58,6 +58,6 @@
 * [Milestone 5](https://github.com/bounswe/bounswe2018group3/wiki/Milestone-5)
 
 # **Reports**
-* [Milestone 1]()
+* [Milestone 1](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/reports/report-milestone1.pdf)
 * [Milestone 2]()
 * [Final]()
