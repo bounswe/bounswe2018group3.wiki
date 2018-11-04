@@ -13,7 +13,7 @@
 * Oğuzhan Yetimoğlu
 
 # 1. Preparation Before Meeting
-* 1.1. Taking notes that include feedbacks from consumer.
+* 1.1. Taking notes that include feedbacks from the customer.
 * 1.2. Merging all branches to the dev branch and closing unused branches.
 
 # 2. Agenda
