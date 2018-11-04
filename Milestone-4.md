@@ -9,4 +9,3 @@
 
 * Web: Admin Panel (frontend)
 * Web: Admin Panel (backend)
-* Android: Admin Panel
