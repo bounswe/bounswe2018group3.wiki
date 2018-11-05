@@ -51,9 +51,6 @@
 * 4.7. Creation of database models of event and profile pages and their endpoints.
 
    **Deadline:** 05.11 23:59 **Assignees:** Onur Varkıvanç, Furkan Enes Yalçın
-* 4.8. Finish admin panel for android.
-
-   **Deadline:** 05.11 23:59 **Assignees:** Mustafa Şişik, Çağdaş Tombul
-* 4.9. Revise what is done for event item in android.
+* 4.8. Revise what is done for event item in android and end it if there is something missing.
 
    **Deadline:** 05.11 23:59 **Assignees:** Mustafa Şişik, Çağdaş Tombul
