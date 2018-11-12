@@ -3,9 +3,18 @@
 
 ***Deliverables***
 
-* Web: Event Item (frontend)
-* Web: Event Item(backend)
-* Android: Event Item
+* Web: Event Page (frontend)
+* Web: Event Page(backend)
+* Android: Event Page
 
 * Web: Admin Panel (frontend)
 * Web: Admin Panel (backend)
+
+* Web: Profile Page (frontend)
+* Web: Profile Page (backend)
+* Android: Profile Page
+
+* Web: Home Page (frontend)
+* Web: Home Page (backend)
+* Android: Home Page
+
