@@ -29,7 +29,7 @@
 * [Meeting #5 - 23.10.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%232.5)
 * [Meeting #6 - 30.10.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%236)
 * [Meeting #7 - 06.11.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%237)
-* [Meeting #8 - 13.11.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%238%5B13.11.18%5D)
+* [Meeting #8 - 13.11.2018](https://github.com/bounswe/bounswe2018group3/wiki/Meeting-%238---%5B13.11.18%5D)
 
 # **Project**
 * [Communication Plan](https://github.com/bounswe/bounswe2018group3/wiki/Communication-Plan)
