@@ -27,7 +27,7 @@
 * 3.5. Settings page will be added to frontend.
 * 3.6. Notifications will be implemented.
 * 3.7. Annotation database will be initialized.
-* 3.8. A way to flag events as inappropriate or as "not cultural".
+* 3.8. A way to flag events as inappropriate or as "not cultural" should be added.
 
 # 4. TO-DO list
 * 4.1. Implementing new rating system.
