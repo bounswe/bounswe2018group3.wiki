@@ -151,7 +151,6 @@
 
 #### 1.2.1.8 User Interface
 * **1.2.1.8.1** Users should be able to change the website’s [colour scheme](#colorscheme).
-* **1.2.1.8.2** Users should be able to change to [night mode](#nightmode).
 
 #### 1.2.1.9 Comments
 * **1.2.1.9.1** Users shall be able to [vote](#vote) comments by upvoting or downvoting them.
