@@ -9,7 +9,8 @@ Below you can find a list of endpoints currently active. This list will be updat
 - /api/v1/events/search/?search=<keyword> -> **GET** request returns a list of events that contain the keyword. The fields that are being searched are "info", "name", "country", "city" and "artist".
 - /api/v1/events/homepage/<page> -> **GET** request returns events sorted by event date. Closest date appears first. Page argument starts from 0 and each value returns the next 10 events.
 - /api/v1/events/rate/< event_id >/<new_rating> -> **GET** request updates the event with given id with the new rating and returns the calculated rating. New rating is expected to be a positive integer.
-- /api/v1/events/flag/< event_id > -> **GET** request returns the current rating and a list of people that has flagged this event as inappropriate. Only superusers can use this to check how many people have flagged the event
+- /api/v1/events/rate/< event_id >/<new_rating> -> **DELETE** request clears any previous rating by current user from the target event. new_rating field is irrelevant, you can give an arbitrary number, but a number has to be given in order for this endpoint to work.
+- /api/v1/events/flag/< event_id > -> **GET** request returns the current rating and a list of people that has flagged this event as inappropriate. Only superusers can use this to check how many people have flagged the event.
 - /api/v1/events/flag/< event_id > -> **POST** request makes the current user flag this event as inappropriate.
 - /api/v1/events/flag/< event_id > -> **DELETE** request removes the inappropriate flag that was set before by the user.
 
@@ -20,8 +21,9 @@ Below you can find a list of endpoints currently active. This list will be updat
 - /api/v1/users/delete/< user_id > -> **DELETE** request deletes the user with given id from database. Only the superusers can delete a user.
 - /api/v1/users/search/?search=<keyword> -> **GET** request returns a list of users that contain the keyword. The fields that are being searched are "first_name", "last_name", "country", "city" and "username".
 - /api/v1/users/rate/< user_id >/<new_rating> -> **GET** request updates the user with given id with the new rating and returns the calculated rating. New rating is expected to be a positive integer.
+- /api/v1/users/rate/< user_id >/<new_rating> -> **DELETE** request clears any previous rating by current user from the target user. new_rating field is irrelevant, you can give an arbitrary number, but a number has to be given in order for this endpoint to work.
 - /api/v1/users/getpic/< user_id > -> **GET** request returns the profile picture of the user with given id.
-- /api/v1/users/flag/< user_id > -> **GET** request returns the current rating and a list of people that has flagged this user as inappropriate. Only superusers can use this to check how many people have flagged the event
+- /api/v1/users/flag/< user_id > -> **GET** request returns the current rating and a list of people that has flagged this user as inappropriate. Only superusers can use this to check how many people have flagged the event.
 - /api/v1/users/flag/< user_id > -> **POST** request makes the current user flag target user as inappropriate.
 - /api/v1/users/flag/< user_id > -> **DELETE** request removes the inappropriate flag on target user that was set before by the current user.
 - /api/v1/users/attend/< event_id > -> **GET** request adds the current user to the attendant list of the event with given id (therefore marks user as attending / attended).
@@ -49,33 +51,46 @@ Below you can find a list of endpoints currently active. This list will be updat
 For practical reasons, comments are divided into two classes as _EventComment_ and _UserComment_ classes. As names suggest, _EventComment_ class is for the comments that will show up on event pages, while _UserComment_ class is for the comments that will show up on user pages. The endpoints of two are very very similar.
 
 #### UserComment endpoints
-- /api/v1/usercomment/ -> **GET** request returns all UserComments in the database.
-- /api/v1/usercomment/ -> **POST** request creates a new UserComment. Required fields must be passed inside the request body. Here, required fields are "title", "content" and "user_id". "user_id" argument decides to which user you are commenting on. Author of the comment is automatically set to the creating user, and date-time is set to current server time.
-- /api/v1/usercomment/< id > -> **GET** request returns UserComment with given id.
-- /api/v1/usercomment/edit/< id > -> **PATCH** request modifies the UserComment with given id. Fields that will be modified should be sent with request body. Only the author can edit the comment. 
-- /api/v1/usercomment/delete/< id > -> **DELETE** request deletes the UserComment with given id from database. Only the author and superusers can delete a comment.
-- /api/v1/usercomment/search/?search=<keyword> -> **GET** request returns a list of UserComments that contain the keyword. The fields that are being searched are "title", "content" and "author".
+- /api/v1/usercomments/ -> **GET** request returns all UserComments in the database.
+- /api/v1/usercomments/ -> **POST** request creates a new UserComment. Required fields must be passed inside the request body. Here, required fields are "title", "content" and "user_id". "user_id" argument decides to which user you are commenting on. Author of the comment is automatically set to the creating user, and date-time is set to current server time.
+- /api/v1/usercomments/< id > -> **GET** request returns UserComment with given id.
+- /api/v1/usercomments/edit/< id > -> **PATCH** request modifies the UserComment with given id. Fields that will be modified should be sent with request body. Only the author can edit the comment. 
+- /api/v1/usercomments/delete/< id > -> **DELETE** request deletes the UserComment with given id from database. Only the author and superusers can delete a comment.
+- /api/v1/usercomments/search/?search=<keyword> -> **GET** request returns a list of UserComments that contain the keyword. The fields that are being searched are "title", "content" and "author".
+- /api/v1/usercomments/rate/< comment_id >/<new_rating> -> **GET** request gives an upvote or downvote to a comment by current user. new_rating field should be -1 for downvote and 1 for upvote.
+- /api/v1/usercomments/rate/< comment_id >/<new_rating> -> **DELETE** request clears any previous rating by current user from the target comment. Here new_rating field is irrelevant, you can give an arbitrary number, but a number has to be given in order for this endpoint to work.
+- /api/v1/usercomments/flag/< comment_id > -> **GET** request returns the current rating and a list of people that has flagged this comment as inappropriate. Only superusers can use this to check how many people have flagged the comment.
+- /api/v1/usercomments/flag/< comment_id > -> **POST** request makes the current user flag target comment as inappropriate.
+- /api/v1/usercomments/flag/< comment_id > -> **DELETE** request removes the inappropriate flag on target comment that was set before by the current user.
 
 #### EventComment endpoints
-- /api/v1/eventcomment/ -> **GET** request returns all EventComments in the database.
-- /api/v1/eventcomment/ -> **POST** request creates a new EventComment. Required fields must be passed inside the request body. Here, required fields are "title", "content" and "event_id". "event_id" argument decides to which event you are commenting on. Author of the comment is automatically set to the creating user, and date-time is set to current server time.
-- /api/v1/eventcomment/< id > -> **GET** request returns EventComment with given id.
-- /api/v1/eventcomment/edit/< id > -> **PATCH** request modifies the EventComment with given id. Fields that will be modified should be sent with request body. Only the author can edit the comment. 
+- /api/v1/eventcomments/ -> **GET** request returns all EventComments in the database.
+- /api/v1/eventcomments/ -> **POST** request creates a new EventComment. Required fields must be passed inside the request body. Here, required fields are "title", "content" and "event_id". "event_id" argument decides to which event you are commenting on. Author of the comment is automatically set to the creating user, and date-time is set to current server time.
+- /api/v1/eventcomments/< id > -> **GET** request returns EventComment with given id.
+- /api/v1/eventcomments/edit/< id > -> **PATCH** request modifies the EventComment with given id. Fields that will be modified should be sent with request body. Only the author can edit the comment. 
 - /api/v1/eventcomment/delete/< id > -> **DELETE** request deletes the EventComment with given id from database. Only the author and superusers can delete a comment.
-- /api/v1/eventcomment/search/?search=<keyword> -> **GET** request returns a list of EventComments that contain the keyword. The fields that are being searched are "title", "content" and "author".
+- /api/v1/eventcomments/search/?search=<keyword> -> **GET** request returns a list of EventComments that contain the keyword. The fields that are being searched are "title", "content" and "author".
+- /api/v1/eventcomments/rate/< comment_id >/<new_rating> -> **GET** request gives an upvote or downvote to a comment by current user. new_rating field should be -1 for downvote and 1 for upvote.
+- /api/v1/eventcomments/rate/< comment_id >/<new_rating> -> **DELETE** request clears any previous rating by current user from the target comment. Here new_rating field is irrelevant, you can give an arbitrary number, but a number has to be given in order for this endpoint to work.
+- /api/v1/eventcomments/flag/< comment_id > -> **GET** request returns the current rating and a list of people that has flagged this comment as inappropriate. Only superusers can use this to check how many people have flagged the comment.
+- /api/v1/eventcomments/flag/< comment_id > -> **POST** request makes the current user flag target comment as inappropriate.
+- /api/v1/eventcomments/flag/< comment_id > -> **DELETE** request removes the inappropriate flag on target comment that was set before by the current user.
 
-#### Image Endpoints
-- /api/v1/userImage/ -> **GET** request returns all images for all users in the database.
-- /api/v1/userImage/ -> **POST** request with an image file in the body as "content" uploads an image. Image's user is the user which is logged in.
-- /api/v1/userImage/< userImage_id > -> **GET** request returns userImage with given id. With the link in "content" you can access the image.
-- /api/v1/eventImage/ -> **GET** request returns all images for all events in the database.
-- /api/v1/eventImage/ -> **POST** request with an image file in the body as "content" uploads an image. You should also give an "event_id" which is the id of the event which this image belongs to.
-- /api/v1/eventImage/< eventImage_id > -> **GET** request returns eventImage with given id. With the link in "content" you can access the image.
+## Images
+Events and Users have a field named "images" which is a list that includes eventImage ids or userImage ids, respectively.
+
+#### UserImage endpoints
+- /api/v1/userimages/ -> **GET** request returns all images for all users in the database.
+- /api/v1/userimages/ -> **POST** request with an image file in the body as "content" uploads an image. Image's user is the user which is logged in.
+- /api/v1/userimages/< userImage_id > -> **GET** request returns userImage with given id. With the link in "content" you can access the image.
+
+#### EventImage endpoints
+- /api/v1/eventimages/ -> **GET** request returns all images for all events in the database.
+- /api/v1/eventimages/ -> **POST** request with an image file in the body as "content" uploads an image. You should also give an "event_id" in request body, which will be the id of the event which this image belongs to.
+- /api/v1/eventimages/< eventImage_id > -> **GET** request returns eventImage with given id. With the link in "content" you can access the image.
 
 _**Note:** For nearly all requests, user must be authenticated (authentication token must be sent in the header of the request)._
 
 _**Note:** Please pay attention to the fact that some of the urls have a slash "/" at the end. If you forget to put this slash, or put an extra slash at the end of a url that shouldn't have one, you will get an error message saying "page not found"._
-
-_**Note:** Events and Users have a field named "images" which is a list that includes eventImage_ids or userImage ids, respectively._
 
 _**Note:** For any further questions, you can message OmegaIV._
