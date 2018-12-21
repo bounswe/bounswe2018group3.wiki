@@ -64,6 +64,8 @@ For practical reasons, comments are divided into two classes as _EventComment_ a
 - /api/v1/eventcomment/delete/< id > -> **DELETE** request deletes the EventComment with given id from database. Only the author and superusers can delete a comment.
 - /api/v1/eventcomment/search/?search=<keyword> -> **GET** request returns a list of EventComments that contain the keyword. The fields that are being searched are "title", "content" and "author".
 
-_Note: For nearly all requests, user must be authenticated (authentication token must be sent in the header of the request)._
-_Note: Please pay attention to the fact that some of the urls have a slash "/" at the end. If you forget to put this slash, or put an extra slash at the end of a url that shouldn't have one, you will get an error message saying "page not found"._
-_Note: For any further questions, you can message OmegaIV.
+_**Note:** For nearly all requests, user must be authenticated (authentication token must be sent in the header of the request)._
+
+_**Note:** Please pay attention to the fact that some of the urls have a slash "/" at the end. If you forget to put this slash, or put an extra slash at the end of a url that shouldn't have one, you will get an error message saying "page not found"._
+
+_**Note:** For any further questions, you can message OmegaIV._
