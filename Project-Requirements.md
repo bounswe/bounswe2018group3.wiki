@@ -140,7 +140,7 @@
 
 #### 1.2.1.7 Events and Event Pages
 * **1.2.1.7.1** Users shall be able to create event pages for both upcoming and past events.
-* **1.2.1.7.2** Users shall be able to mark upcoming events as "going" or "not going" and past events as "attended".
+* **1.2.1.7.2** Users shall be able to mark upcoming events as "going" and past events as "attended".
 * **1.2.1.7.3** Users shall be able to annotate event information and multimedia added to an event page with explanations, questions, answers, location  and links.
 * **1.2.1.7.4** Users shall be able to see highly voted, nearby upcoming events in their personal homepage labelled with the [tags](#tag) they are watching.
 * **1.2.1.7.5** Users shall be able to rate reflecting their experience on cultural event pages.
