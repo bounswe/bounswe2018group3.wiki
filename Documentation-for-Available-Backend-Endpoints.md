@@ -64,8 +64,18 @@ For practical reasons, comments are divided into two classes as _EventComment_ a
 - /api/v1/eventcomment/delete/< id > -> **DELETE** request deletes the EventComment with given id from database. Only the author and superusers can delete a comment.
 - /api/v1/eventcomment/search/?search=<keyword> -> **GET** request returns a list of EventComments that contain the keyword. The fields that are being searched are "title", "content" and "author".
 
+#### Image Endpoints
+- /api/v1/userImage/ -> **GET** request returns all images for all users in the database.
+- /api/v1/userImage/ -> **POST** request with an image file in the body as "content" uploads an image. Image's user is the user which is logged in.
+- /api/v1/userImage/< userImage_id > -> **GET** request returns userImage with given id. With the link in "content" you can access the image.
+- /api/v1/eventImage/ -> **GET** request returns all images for all events in the database.
+- /api/v1/eventImage/ -> **POST** request with an image file in the body as "content" uploads an image. You should also give an "event_id" which is the id of the event which this image belongs to.
+- /api/v1/eventImage/< eventImage_id > -> **GET** request returns eventImage with given id. With the link in "content" you can access the image.
+
 _**Note:** For nearly all requests, user must be authenticated (authentication token must be sent in the header of the request)._
 
 _**Note:** Please pay attention to the fact that some of the urls have a slash "/" at the end. If you forget to put this slash, or put an extra slash at the end of a url that shouldn't have one, you will get an error message saying "page not found"._
+
+_**Note:** Events and Users have a field named "images" which is a list that includes eventImage_ids or userImage ids, respectively._
 
 _**Note:** For any further questions, you can message OmegaIV._
