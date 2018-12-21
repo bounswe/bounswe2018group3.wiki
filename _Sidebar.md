@@ -38,6 +38,7 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2018group3/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group3/wiki/Sequence-Diagrams)
 * [Test Cases](https://github.com/bounswe/bounswe2018group3/wiki/Test-Cases)
+* [Backend Endpoint Documentation](https://github.com/bounswe/bounswe2018group3/wiki/Documentation-for-Available-Backend-Endpoints)
 
 # **Research**
 * [Git](https://github.com/bounswe/bounswe2018group3/wiki/Git)
