@@ -9,7 +9,7 @@ Below you can find a list of endpoints currently active. This list will be updat
 - /api/v1/events/search/?search=<keyword> -> **GET** request returns a list of events that contain the keyword. The fields that are being searched are "info", "name", "country", "city" and "artist".
 - /api/v1/events/homepage/<page> -> **GET** request returns events sorted by event date. Closest date appears first. Page argument starts from 0 and each value returns the next 10 events.
 - /api/v1/events/rate/< event_id >/<new_rating> -> **GET** request updates the event with given id with the new rating and returns the calculated rating. New rating is expected to be a positive integer.
-- /api/v1/events/rate/< event_id >/<new_rating> -> **DELETE** request clears any previous rating by current user from the target event. new_rating field is irrelevant, you can give an arbitrary number, but a number has to be given in order for this endpoint to work.
+- /api/v1/events/rate/< event_id > -> **DELETE** request clears any previous rating by current user from the target event.
 - /api/v1/events/flag/< event_id > -> **GET** request returns the current rating and a list of people that has flagged this event as inappropriate. Only superusers can use this to check how many people have flagged the event.
 - /api/v1/events/flag/< event_id > -> **POST** request makes the current user flag this event as inappropriate.
 - /api/v1/events/flag/< event_id > -> **DELETE** request removes the inappropriate flag that was set before by the user.
@@ -21,7 +21,7 @@ Below you can find a list of endpoints currently active. This list will be updat
 - /api/v1/users/delete/< user_id > -> **DELETE** request deletes the user with given id from database. Only the superusers can delete a user.
 - /api/v1/users/search/?search=<keyword> -> **GET** request returns a list of users that contain the keyword. The fields that are being searched are "first_name", "last_name", "country", "city" and "username".
 - /api/v1/users/rate/< user_id >/<new_rating> -> **GET** request updates the user with given id with the new rating and returns the calculated rating. New rating is expected to be a positive integer.
-- /api/v1/users/rate/< user_id >/<new_rating> -> **DELETE** request clears any previous rating by current user from the target user. new_rating field is irrelevant, you can give an arbitrary number, but a number has to be given in order for this endpoint to work.
+- /api/v1/users/rate/< user_id > -> **DELETE** request clears any previous rating by current user from the target user.
 - /api/v1/users/getpic/< user_id > -> **GET** request returns the profile picture of the user with given id.
 - /api/v1/users/flag/< user_id > -> **GET** request returns the current rating and a list of people that has flagged this user as inappropriate. Only superusers can use this to check how many people have flagged the event.
 - /api/v1/users/flag/< user_id > -> **POST** request makes the current user flag target user as inappropriate.
@@ -58,7 +58,7 @@ For practical reasons, comments are divided into two classes as _EventComment_ a
 - /api/v1/usercomments/delete/< id > -> **DELETE** request deletes the UserComment with given id from database. Only the author and superusers can delete a comment.
 - /api/v1/usercomments/search/?search=<keyword> -> **GET** request returns a list of UserComments that contain the keyword. The fields that are being searched are "title", "content" and "author".
 - /api/v1/usercomments/rate/< comment_id >/<new_rating> -> **GET** request gives an upvote or downvote to a comment by current user. new_rating field should be -1 for downvote and 1 for upvote.
-- /api/v1/usercomments/rate/< comment_id >/<new_rating> -> **DELETE** request clears any previous rating by current user from the target comment. Here new_rating field is irrelevant, you can give an arbitrary number, but a number has to be given in order for this endpoint to work.
+- /api/v1/usercomments/rate/< comment_id > -> **DELETE** request clears any previous rating by current user from the target comment.
 - /api/v1/usercomments/flag/< comment_id > -> **GET** request returns the current rating and a list of people that has flagged this comment as inappropriate. Only superusers can use this to check how many people have flagged the comment.
 - /api/v1/usercomments/flag/< comment_id > -> **POST** request makes the current user flag target comment as inappropriate.
 - /api/v1/usercomments/flag/< comment_id > -> **DELETE** request removes the inappropriate flag on target comment that was set before by the current user.
@@ -71,7 +71,7 @@ For practical reasons, comments are divided into two classes as _EventComment_ a
 - /api/v1/eventcomment/delete/< id > -> **DELETE** request deletes the EventComment with given id from database. Only the author and superusers can delete a comment.
 - /api/v1/eventcomments/search/?search=<keyword> -> **GET** request returns a list of EventComments that contain the keyword. The fields that are being searched are "title", "content" and "author".
 - /api/v1/eventcomments/rate/< comment_id >/<new_rating> -> **GET** request gives an upvote or downvote to a comment by current user. new_rating field should be -1 for downvote and 1 for upvote.
-- /api/v1/eventcomments/rate/< comment_id >/<new_rating> -> **DELETE** request clears any previous rating by current user from the target comment. Here new_rating field is irrelevant, you can give an arbitrary number, but a number has to be given in order for this endpoint to work.
+- /api/v1/eventcomments/rate/< comment_id > -> **DELETE** request clears any previous rating by current user from the target comment.
 - /api/v1/eventcomments/flag/< comment_id > -> **GET** request returns the current rating and a list of people that has flagged this comment as inappropriate. Only superusers can use this to check how many people have flagged the comment.
 - /api/v1/eventcomments/flag/< comment_id > -> **POST** request makes the current user flag target comment as inappropriate.
 - /api/v1/eventcomments/flag/< comment_id > -> **DELETE** request removes the inappropriate flag on target comment that was set before by the current user.
