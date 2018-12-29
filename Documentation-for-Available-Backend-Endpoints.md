@@ -52,7 +52,7 @@ For practical reasons, comments are divided into two classes as _EventComment_ a
 
 #### UserComment endpoints
 - /api/v1/usercomments/ -> **GET** request returns all UserComments in the database.
-- /api/v1/usercomments/ -> **POST** request creates a new UserComment. Required fields must be passed inside the request body. Here, required fields are "title", "content" and "user_id". "user_id" argument decides to which user you are commenting on. Author of the comment is automatically set to the creating user, and date-time is set to current server time.
+- /api/v1/usercomments/ -> **POST** request creates a new UserComment. Required fields must be passed inside the request body. Here, required fields are "title", "content" and "user". "user" argument decides to which user you are commenting on, it must be set to the id of target user. Author of the comment is automatically set to the creating user, and date-time is set to current server time.
 - /api/v1/usercomments/< id > -> **GET** request returns UserComment with given id.
 - /api/v1/usercomments/edit/< id > -> **PATCH** request modifies the UserComment with given id. Fields that will be modified should be sent with request body. Only the author can edit the comment. 
 - /api/v1/usercomments/delete/< id > -> **DELETE** request deletes the UserComment with given id from database. Only the author and superusers can delete a comment.
@@ -65,7 +65,7 @@ For practical reasons, comments are divided into two classes as _EventComment_ a
 
 #### EventComment endpoints
 - /api/v1/eventcomments/ -> **GET** request returns all EventComments in the database.
-- /api/v1/eventcomments/ -> **POST** request creates a new EventComment. Required fields must be passed inside the request body. Here, required fields are "title", "content" and "event_id". "event_id" argument decides to which event you are commenting on. Author of the comment is automatically set to the creating user, and date-time is set to current server time.
+- /api/v1/eventcomments/ -> **POST** request creates a new EventComment. Required fields must be passed inside the request body. Here, required fields are "title", "content" and "event". "event" argument decides to which event you are commenting on, it must be set to the id of the event. Author of the comment is automatically set to the creating user, and date-time is set to current server time.
 - /api/v1/eventcomments/< id > -> **GET** request returns EventComment with given id.
 - /api/v1/eventcomments/edit/< id > -> **PATCH** request modifies the EventComment with given id. Fields that will be modified should be sent with request body. Only the author can edit the comment. 
 - /api/v1/eventcomment/delete/< id > -> **DELETE** request deletes the EventComment with given id from database. Only the author and superusers can delete a comment.
