@@ -2,7 +2,7 @@ Below you can find a list of endpoints currently active. This list will be updat
 
 #### Event endpoints
 - /api/v1/events/ -> **GET** request returns all events in the database.
-- /api/v1/events/ -> **POST** request creates a new event, arguments should be supplied inside request's body (name, price and artist fields are required).
+- /api/v1/events/ -> **POST** request creates a new event, arguments should be supplied inside request's body (name, price and artist fields are required). "tag_ids":[tag_id_1, tag_id_2,...] this argument can be used while creating an event and associates this event with given tags.
 - /api/v1/events/< event_id > -> **GET** request returns event with given id.
 - /api/v1/events/edit/< event_id > -> **PATCH** request modifies the event with given id. Fields that will be modified should be sent with request body. Only its creator can edit the event.
 - /api/v1/events/delete/< event_id > -> **DELETE** request deletes the event with given id from database. Only the creator and superusers can delete an event.
