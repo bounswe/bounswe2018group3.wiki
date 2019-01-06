@@ -1,6 +1,6 @@
 **Location:** Lounge
 
-**Date/Time:** 11.12.18 / 15:30
+**Date/Time:** 04.12.18 / 9:30
 
 # Attendees:
 * Özge Dinçsoy
@@ -13,17 +13,15 @@
 * Çağdaş Tombul
 
 # 1. Preparation Before Meeting
-* 1.1. Database changed back to sqlite3
-* 1.2. Working on GET, PUT, POST functionalities of Event
-* 1.3. Implementing Search function for event
+* 1.1. Finalize tasks for the milestone 2.
 
 # 2. Agenda
-* 2.1. 
+* 2.1. Deploy final version of branches.
 
 # 3. Outcomes
-* 3.1. 
+* 3.1. Create a storyline for preparing presentations.
 
 # 4. TO-DO list
-* 4.1. 
+* 4.1. Storyline preparation
 
-   **Deadline:** 16.12 23:59 **Assignees:** Onur Varkıvanç, Oğuzhan Yetimoğlu, Furkan Enes Yalçın
+   **Deadline:** 04.12 13:00 **Assignees:** All team members
