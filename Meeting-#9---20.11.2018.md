@@ -10,6 +10,7 @@
 * Oğuzhan Yetimoğlu
 * Deniz Aksoy
 * Mustafa Şişik
+* Çağdaş Tombul
 
 # 1. Preparation Before Meeting
 * 1.1. Design an annotation model
