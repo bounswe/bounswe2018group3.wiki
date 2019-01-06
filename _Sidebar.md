@@ -67,7 +67,7 @@
 * [Milestone 5](https://github.com/bounswe/bounswe2018group3/wiki/Milestone-5)
 
 # **Test Cases**
-* [Test Cases]
+* [Test Cases](https://github.com/bounswe/bounswe2018group3/blob/dev/rsrc/testcases/testcases.pdf)
 * [Test Case Results]
 
 # **Reports**
