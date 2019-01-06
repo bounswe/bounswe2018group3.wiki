@@ -9,6 +9,7 @@
 * Uğurcan Arıkan
 * Oğuzhan Yetimoğlu
 * Deniz Aksoy
+* Çağdaş Tombul
 * Mustafa Şişik
 
 # 1. Preparation Before Meeting
