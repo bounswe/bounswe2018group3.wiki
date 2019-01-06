@@ -4,23 +4,40 @@
 
 # Attendees:
 * Özge Dinçsoy
-* Onur Varkıvanç (Notetaker)
+* Onur Varkıvanç
 * Furkan Enes Yalçın
-* Uğurcan Arıkan
+* Uğurcan Arıkan (Notetaker)
 * Oğuzhan Yetimoğlu
 * Deniz Aksoy
 * Mustafa Şişik
 
 # 1. Preparation Before Meeting
-* 1.1. 
+* 1.1. Design an annotation model
+* 1.2. Read W3C Documentation
 
 # 2. Agenda
 * 2.1. 
+* 2.2. 
 
 # 3. Outcomes
-* 3.1. 
+* 3.1. Keep working an annotation model
+* 3.2. Models and serializers will be updated.
+* 3.3. Database will be changed to mongodb for annotation.
+* 3.4. Create event page will be implemented.
 
 # 4. TO-DO list
-* 4.1. 
+* 4.1. Keep working an annotation model
 
-   **Deadline:** 16.12 23:59 **Assignees:** Onur Varkıvanç, Oğuzhan Yetimoğlu, Furkan Enes Yalçın
+   **Deadline:** 26.12 23:59 **Assignees:** All team members
+
+* 4.2. Update models and serializers
+
+   **Deadline:** 26.12 23:59 **Assignees:** Oğuzhan Yetimoğlu, Onur Varkıvanç
+
+* 4.3. Change database to mongodb  
+
+   **Deadline:** 26.12 23:59 **Assignees:** Furkan Enes Yalçın
+
+* 4.4. Create event page
+
+   **Deadline:** 26.12 23:59 **Assignees:** Uğurcan Arıkan, Özge Dinçsoy
