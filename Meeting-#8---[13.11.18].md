@@ -27,4 +27,4 @@
 
 * 3.1. Each member will design an annotation model
 * 3.2. Working on the tasks of the last week will continue
-* 3.3. On Saturday, the group will meet and discuss about annotations.
+* 3.3. On Tuesday 20.11.2018, the group will meet and discuss about annotations.
