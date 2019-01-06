@@ -8,6 +8,9 @@
 * Furkan Enes Yalçın
 * Uğurcan Arıkan
 * Oğuzhan Yetimoğlu
+* Deniz Aksoy
+* Çağdaş Tombul
+* Mustafa Şişik
 
 # 1. Preparation Before Meeting
 * 1.1. 
