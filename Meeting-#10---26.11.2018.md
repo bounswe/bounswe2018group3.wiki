@@ -20,6 +20,7 @@
 * 2.1. Status check on our current tasks that have been decided before
 * 2.2. Database issue will be handled for the annotations
 * 2.3. Create event page design will be reviewed
+* 2.4. Android design will be reviewed.
 
 # 3. Outcomes
 * 3.1. It has been decided that mongodb would be harder thus sqlite3 will be used for the database 
