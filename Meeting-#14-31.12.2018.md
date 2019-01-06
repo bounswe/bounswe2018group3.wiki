@@ -1,6 +1,6 @@
 **Location:** Lounge
 
-**Date/Time:** 25.12.18 / 15:30
+**Date/Time:** 31.12.18 / 15:30
 
 # Attendees:
 * Özge Dinçsoy
