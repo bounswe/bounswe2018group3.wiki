@@ -16,8 +16,8 @@
 * 1.2. Read W3C Documentation
 
 # 2. Agenda
-* 2.1. 
-* 2.2. 
+* 2.1. Discuss annotations
+* 2.2. Status check on our current tasks
 
 # 3. Outcomes
 * 3.1. Keep working an annotation model
