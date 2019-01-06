@@ -25,6 +25,7 @@
 * 3.2. Models and serializers will be updated.
 * 3.3. Database will be changed to mongodb for annotation.
 * 3.4. Create event page will be implemented.
+* 3.5. Profile page layout will be ready.
 
 # 4. TO-DO list
 * 4.1. Keep working an annotation model
@@ -42,3 +43,16 @@
 * 4.4. Create event page
 
    **Deadline:** 26.12 23:59 **Assignees:** Uğurcan Arıkan, Özge Dinçsoy
+
+* 4.5. Create profile page
+
+   **Deadline:** 26.12 23:59 **Assignees:** Çağdaş Tombul, Mustafa Şişik
+
+* 4.6. Homepage event list integration with the backend
+
+   **Deadline:** 26.12 23:59 **Assignees:** Mustafa Şişik
+
+* 4.7. Create simple user event layout for profile page
+
+   **Deadline:** 26.12 23:59 **Assignees:** Çağdaş Tombul
+
