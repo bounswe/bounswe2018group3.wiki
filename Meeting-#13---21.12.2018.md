@@ -31,3 +31,7 @@
 * 4.2. Tags will be prioritized.
 
    **Deadline:** 31.12 23:59 **Assignees:** All team members
+
+* 4.3. Guest user pages and functionalities will be handled.
+
+   **Deadline:** 31.12 23:59 **Assignees:** Çağdaş Tombul, Mustafa Şişik
