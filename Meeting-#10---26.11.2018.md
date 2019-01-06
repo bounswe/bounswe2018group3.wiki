@@ -24,6 +24,11 @@
 # 3. Outcomes
 * 3.1. It has been decided that mongodb would be harder thus sqlite3 will be used for the database 
 * 3.2. Some changes will be made on the create event page
+* 3.3. Backend team will start to GET, POST and PUT functionalities 
+* 3.4. Search will be implemented in the backend
+* 3.5. Search results will be implemented in the frontend
+* 3.6. Event rating will be implemented in the backend and frontend
+* 3.7. Frontend will be connected to the backend
 
 # 4. TO-DO list
 * 4.1. Use sqlite3 for the database 
@@ -33,3 +38,23 @@
 * 4.2. Change create event page
 
    **Deadline:** 04.12 23:59 **Assignees:** Uğurcan Arıkan, Özge Dinçsoy
+
+* 4.3. Start implementing GET, POST and PUT functionalities
+
+   **Deadline:** 04.12 23:59 **Assignees:** Onur Varkıvanç, Oğuzhan Yetimoğlu, Furkan Enes Yalçın
+
+* 4.4. Implement Search functionality
+
+   **Deadline:** 04.12 23:59 **Assignees:** Onur Varkıvanç, Oğuzhan Yetimoğlu, Furkan Enes Yalçın
+
+* 4.5. Implement Search results page
+
+   **Deadline:** 04.12 23:59 **Assignees:** Deniz Aksoy
+
+* 4.6. Event rating will be implemented in backend and frontend 
+
+   **Deadline:** 04.12 23:59 **Assignees:** Onur Varkıvanç, Oğuzhan Yetimoğlu, Furkan Enes Yalçın, Özge Dinçsoy
+
+* 4.7. Connect frontend to backend 
+
+   **Deadline:** 04.12 23:59 **Assignees:** Deniz Aksoy, Uğurcan Arıkan
