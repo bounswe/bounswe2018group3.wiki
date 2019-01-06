@@ -66,6 +66,10 @@
 * [Milestone 4](https://github.com/bounswe/bounswe2018group3/wiki/Milestone-4)
 * [Milestone 5](https://github.com/bounswe/bounswe2018group3/wiki/Milestone-5)
 
+# **Test Cases**
+* [Test Cases]
+* [Test Case Results]
+
 # **Reports**
 * [Milestone 1](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/reports/report-milestone1.pdf)
 * [Milestone 2](https://github.com/bounswe/bounswe2018group3/blob/dev/rsrc/reports/MILESTONE%20%232%20REPORT%20OF%20GROUP%203.pdf)
