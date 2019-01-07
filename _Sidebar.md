@@ -72,4 +72,4 @@
 # **Reports**
 * [Milestone 1](https://github.com/bounswe/bounswe2018group3/blob/master/rsrc/reports/report-milestone1.pdf)
 * [Milestone 2](https://github.com/bounswe/bounswe2018group3/blob/dev/rsrc/reports/MILESTONE%20%232%20REPORT%20OF%20GROUP%203.pdf)
-* [Final]()
+* [Final](https://github.com/bounswe/bounswe2018group3/blob/dev/rsrc/reports/Final%20Milestone%20Report%20Group%203.pdf)
