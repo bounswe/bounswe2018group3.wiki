@@ -1,7 +1,7 @@
 Audience | Place | Purpose | When 
 ------------- | ------------ | ------------- | ------------- 
 Team Members | Whatsapp | To instantly inform members about updates on other channels | Anytime
-Team Members | Boğaziçi University | To plan and task distribution | Mondays at 15:00
+Team Members | Boğaziçi University | To plan and task distribution | Tuesdays at 13:00
 Team Members | Google Drive | As a synchronized workspace for preparation of drafts, plans etc. | Anytime
 Team Members | GitHub | For issue processing | Anytime
 Team Members | Piazza | Polling about meeting time and place, general decisions and questions | Anytime
